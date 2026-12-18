@@ -1,0 +1,1201 @@
+encounter_id,visit_date,department,admission_type,age_group,gender,wait_time_minutes,length_of_stay_days,bed_occupied,readmitted_30d,outcome,insurance_type
+H00001,2025-01-14,Emergency,Urgent,35-49,Other/Not recorded,72,1.6,1,0,Discharged,Private
+H00002,2025-01-27,Cardiology,Urgent,65+,Male,76,2.7,1,0,Discharged,Self-pay
+H00003,2025-02-09,Orthopedics,Elective,18-34,Female,105,3.8,1,0,Discharged,Other
+H00004,2025-02-22,General Medicine,Urgent,50-64,Other/Not recorded,134,4.9,1,0,Discharged,Public
+H00005,2025-03-07,Pediatrics,Urgent,0-17,Male,18,6,1,0,Discharged,Private
+H00006,2025-03-20,Emergency,Urgent,35-49,Female,72,0.6,0,0,Discharged,Self-pay
+H00007,2025-04-02,Emergency,Urgent,65+,Other/Not recorded,101,1.7,1,0,Discharged,Other
+H00008,2025-04-15,Cardiology,Urgent,18-34,Male,105,2.8,1,0,Discharged,Public
+H00009,2025-04-28,Orthopedics,Elective,50-64,Female,134,3.9,1,0,Discharged,Private
+H00010,2025-05-11,General Medicine,Urgent,0-17,Other/Not recorded,18,5,1,0,Discharged,Self-pay
+H00011,2025-05-24,Pediatrics,Urgent,35-49,Male,47,6.1,1,0,Discharged,Other
+H00012,2025-06-06,Emergency,Urgent,65+,Female,101,0.7,0,0,Discharged,Public
+H00013,2025-06-19,Emergency,Urgent,18-34,Other/Not recorded,130,1.8,1,0,Discharged,Private
+H00014,2025-07-02,Cardiology,Emergency,50-64,Male,134,1.8,1,0,Discharged,Self-pay
+H00015,2025-07-15,Orthopedics,Elective,0-17,Female,18,4,1,0,Discharged,Other
+H00016,2025-07-28,General Medicine,Urgent,35-49,Other/Not recorded,47,5.1,1,1,Readmitted,Public
+H00017,2025-08-10,Pediatrics,Urgent,65+,Male,76,6.2,1,0,Discharged,Private
+H00018,2025-08-23,Emergency,Urgent,18-34,Female,130,0.8,0,0,Discharged,Self-pay
+H00019,2025-09-05,Emergency,Urgent,50-64,Other/Not recorded,159,1.9,1,0,Discharged,Other
+H00020,2025-09-18,Orthopedics,Urgent,0-17,Male,18,3,1,0,Discharged,Public
+H00021,2025-10-01,General Medicine,Emergency,35-49,Female,47,6.7,1,0,Discharged,Private
+H00022,2025-10-14,General Medicine,Urgent,65+,Other/Not recorded,76,5.2,1,0,Discharged,Self-pay
+H00023,2025-10-27,Neurology,Urgent,18-34,Male,105,6.3,1,0,Discharged,Other
+H00024,2025-11-09,Emergency,Urgent,50-64,Female,159,0.9,0,0,Discharged,Public
+H00025,2025-11-22,Cardiology,Urgent,0-17,Other/Not recorded,18,2,1,0,Discharged,Private
+H00026,2025-12-05,Orthopedics,Urgent,35-49,Male,47,3.1,1,0,Discharged,Self-pay
+H00027,2025-12-18,General Medicine,Elective,65+,Female,76,4.2,1,0,Discharged,Other
+H00028,2025-12-31,General Medicine,Emergency,18-34,Other/Not recorded,105,3.1,1,0,Discharged,Public
+H00029,2025-01-13,Neurology,Urgent,50-64,Male,134,6.4,1,0,Discharged,Private
+H00030,2025-01-26,Emergency,Emergency,0-17,Female,43,4.5,1,0,Discharged,Self-pay
+H00031,2025-02-08,Cardiology,Urgent,35-49,Other/Not recorded,47,2.1,1,0,Discharged,Other
+H00032,2025-02-21,Orthopedics,Urgent,65+,Male,76,3.2,1,0,Discharged,Public
+H00033,2025-03-06,General Medicine,Elective,18-34,Female,105,4.3,1,0,Discharged,Private
+H00034,2025-03-19,General Medicine,Urgent,50-64,Other/Not recorded,134,5.4,1,0,Discharged,Self-pay
+H00035,2025-04-01,Neurology,Emergency,0-17,Male,18,8,1,0,Discharged,Other
+H00036,2025-04-14,Emergency,Urgent,35-49,Female,72,1.1,0,0,Discharged,Public
+H00037,2025-04-27,Cardiology,Urgent,65+,Other/Not recorded,76,2.2,1,1,Readmitted,Private
+H00038,2025-05-10,Orthopedics,Urgent,18-34,Male,105,3.3,1,0,Discharged,Self-pay
+H00039,2025-05-23,General Medicine,Elective,50-64,Female,134,4.4,1,0,Discharged,Other
+H00040,2025-06-05,Pediatrics,Urgent,0-17,Other/Not recorded,18,5.5,1,0,Discharged,Public
+H00041,2025-06-18,Neurology,Urgent,35-49,Male,47,6.6,1,0,Discharged,Private
+H00042,2025-07-01,Emergency,Urgent,65+,Female,101,1.2,0,0,Discharged,Self-pay
+H00043,2025-07-14,Cardiology,Urgent,18-34,Other/Not recorded,105,2.3,1,0,Discharged,Other
+H00044,2025-07-27,Orthopedics,Urgent,50-64,Male,134,3.4,1,0,Discharged,Public
+H00045,2025-08-09,General Medicine,Elective,0-17,Female,18,4.5,1,0,Discharged,Private
+H00046,2025-08-22,Pediatrics,Urgent,35-49,Other/Not recorded,47,5.6,1,0,Discharged,Self-pay
+H00047,2025-09-04,Neurology,Urgent,65+,Male,76,6.7,1,0,Discharged,Other
+H00048,2025-09-17,Emergency,Urgent,18-34,Female,130,1.3,0,0,Discharged,Public
+H00049,2025-09-30,Cardiology,Emergency,50-64,Other/Not recorded,134,0.8,0,0,Discharged,Private
+H00050,2025-10-13,Orthopedics,Urgent,0-17,Male,18,3.5,1,0,Discharged,Self-pay
+H00051,2025-10-26,General Medicine,Elective,35-49,Female,47,4.6,1,0,Discharged,Other
+H00052,2025-11-08,Pediatrics,Urgent,65+,Other/Not recorded,76,5.7,1,0,Discharged,Public
+H00053,2025-11-21,Emergency,Urgent,18-34,Male,130,6.8,1,1,Readmitted,Private
+H00054,2025-12-04,Emergency,Urgent,50-64,Female,159,1.4,0,0,Discharged,Self-pay
+H00055,2025-12-17,Cardiology,Urgent,0-17,Other/Not recorded,18,2.5,1,0,Discharged,Other
+H00056,2025-12-30,Orthopedics,Emergency,35-49,Male,47,5.7,1,0,Discharged,Public
+H00057,2025-01-12,General Medicine,Elective,65+,Female,76,4.7,1,0,Discharged,Private
+H00058,2025-01-25,Pediatrics,Urgent,18-34,Other/Not recorded,105,5.8,1,1,Readmitted,Self-pay
+H00059,2025-02-07,Emergency,Urgent,50-64,Male,159,6.9,1,0,Discharged,Other
+H00060,2025-02-20,Emergency,Emergency,0-17,Female,43,8.5,1,0,Discharged,Public
+H00061,2025-03-05,Cardiology,Urgent,35-49,Other/Not recorded,47,2.6,1,0,Discharged,Private
+H00062,2025-03-18,Orthopedics,Urgent,65+,Male,76,3.7,1,0,Discharged,Self-pay
+H00063,2025-03-31,General Medicine,Emergency,18-34,Female,105,2.1,1,0,Discharged,Other
+H00064,2025-04-13,Pediatrics,Urgent,50-64,Other/Not recorded,134,5.9,1,0,Discharged,Public
+H00065,2025-04-26,Emergency,Emergency,0-17,Male,43,3.5,1,0,Discharged,Private
+H00066,2025-05-09,Emergency,Urgent,35-49,Female,72,1.6,1,0,Discharged,Self-pay
+H00067,2025-05-22,Cardiology,Urgent,65+,Other/Not recorded,76,2.7,1,0,Discharged,Other
+H00068,2025-06-04,Orthopedics,Urgent,18-34,Male,105,3.8,1,0,Discharged,Public
+H00069,2025-06-17,General Medicine,Elective,50-64,Female,134,4.9,1,1,Readmitted,Private
+H00070,2025-06-30,Neurology,Emergency,0-17,Other/Not recorded,18,7,1,0,Discharged,Self-pay
+H00071,2025-07-13,Emergency,Urgent,35-49,Male,72,0.6,0,0,Deceased,Other
+H00072,2025-07-26,Cardiology,Elective,65+,Female,76,1.7,1,0,Discharged,Public
+H00073,2025-08-08,Orthopedics,Urgent,18-34,Other/Not recorded,105,2.8,1,0,Discharged,Private
+H00074,2025-08-21,General Medicine,Urgent,50-64,Male,134,3.9,1,1,Readmitted,Self-pay
+H00075,2025-09-03,General Medicine,Elective,0-17,Female,18,5,1,0,Discharged,Other
+H00076,2025-09-16,Neurology,Urgent,35-49,Other/Not recorded,47,6.1,1,0,Discharged,Public
+H00077,2025-09-29,Emergency,Urgent,65+,Male,101,0.7,0,0,Discharged,Private
+H00078,2025-10-12,Cardiology,Elective,18-34,Female,105,1.8,1,0,Discharged,Self-pay
+H00079,2025-10-25,Orthopedics,Urgent,50-64,Other/Not recorded,134,2.9,1,1,Readmitted,Other
+H00080,2025-11-07,General Medicine,Urgent,0-17,Male,18,4,1,0,Discharged,Public
+H00081,2025-11-20,General Medicine,Elective,35-49,Female,47,5.1,1,0,Discharged,Private
+H00082,2025-12-03,Neurology,Urgent,65+,Other/Not recorded,76,6.2,1,0,Discharged,Self-pay
+H00083,2025-12-16,Emergency,Urgent,18-34,Male,130,0.8,0,0,Discharged,Other
+H00084,2025-12-29,Cardiology,Emergency,50-64,Female,134,8.3,1,0,Discharged,Public
+H00085,2025-01-11,Orthopedics,Urgent,0-17,Other/Not recorded,18,3,1,0,Discharged,Private
+H00086,2025-01-24,General Medicine,Urgent,35-49,Male,47,4.1,1,0,Discharged,Self-pay
+H00087,2025-02-06,Pediatrics,Elective,65+,Female,76,5.2,1,0,Transferred,Other
+H00088,2025-02-19,Neurology,Urgent,18-34,Other/Not recorded,105,6.3,1,0,Discharged,Public
+H00089,2025-03-04,Emergency,Urgent,50-64,Male,159,0.9,0,0,Discharged,Private
+H00090,2025-03-17,Cardiology,Elective,0-17,Female,18,2,1,1,Readmitted,Self-pay
+H00091,2025-03-30,Orthopedics,Emergency,35-49,Other/Not recorded,47,4.7,1,0,Discharged,Other
+H00092,2025-04-12,General Medicine,Urgent,65+,Male,76,4.2,1,0,Discharged,Public
+H00093,2025-04-25,Pediatrics,Elective,18-34,Female,105,5.3,1,0,Discharged,Private
+H00094,2025-05-08,Neurology,Urgent,50-64,Other/Not recorded,134,6.4,1,0,Discharged,Self-pay
+H00095,2025-05-21,Emergency,Emergency,0-17,Male,43,7.5,1,1,Readmitted,Other
+H00096,2025-06-03,Cardiology,Elective,35-49,Female,47,2.1,1,0,Discharged,Public
+H00097,2025-06-16,Orthopedics,Urgent,65+,Other/Not recorded,76,3.2,1,0,Discharged,Private
+H00098,2025-06-29,General Medicine,Emergency,18-34,Male,105,1.1,0,0,Discharged,Self-pay
+H00099,2025-07-12,Pediatrics,Elective,50-64,Female,134,5.4,1,0,Discharged,Other
+H00100,2025-07-25,Emergency,Emergency,0-17,Other/Not recorded,43,2.5,1,1,Readmitted,Public
+H00101,2025-08-07,Emergency,Urgent,35-49,Male,72,1.1,0,0,Discharged,Private
+H00102,2025-08-20,Cardiology,Elective,65+,Female,76,2.2,1,0,Discharged,Self-pay
+H00103,2025-09-02,Orthopedics,Urgent,18-34,Other/Not recorded,105,3.3,1,0,Discharged,Other
+H00104,2025-09-15,General Medicine,Urgent,50-64,Male,134,4.4,1,0,Discharged,Public
+H00105,2025-09-28,Pediatrics,Emergency,0-17,Female,18,6,1,0,Discharged,Private
+H00106,2025-10-11,Emergency,Urgent,35-49,Other/Not recorded,72,6.6,1,0,Discharged,Self-pay
+H00107,2025-10-24,Emergency,Urgent,65+,Male,101,1.2,0,0,Discharged,Other
+H00108,2025-11-06,Cardiology,Elective,18-34,Female,105,2.3,1,0,Discharged,Public
+H00109,2025-11-19,Orthopedics,Urgent,50-64,Other/Not recorded,134,3.4,1,0,Discharged,Private
+H00110,2025-12-02,General Medicine,Urgent,0-17,Male,18,4.5,1,0,Discharged,Self-pay
+H00111,2025-12-15,Pediatrics,Elective,35-49,Female,47,5.6,1,0,Discharged,Other
+H00112,2025-12-28,Emergency,Urgent,65+,Other/Not recorded,101,6.7,1,0,Discharged,Public
+H00113,2025-01-10,Emergency,Urgent,18-34,Male,130,1.3,0,0,Discharged,Private
+H00114,2025-01-23,Cardiology,Elective,50-64,Female,134,2.4,1,0,Discharged,Self-pay
+H00115,2025-02-05,Orthopedics,Urgent,0-17,Other/Not recorded,18,3.5,1,0,Discharged,Other
+H00116,2025-02-18,General Medicine,Urgent,35-49,Male,47,4.6,1,1,Readmitted,Public
+H00117,2025-03-03,Pediatrics,Elective,65+,Female,76,5.7,1,0,Discharged,Private
+H00118,2025-03-16,Emergency,Urgent,18-34,Other/Not recorded,130,6.8,1,0,Discharged,Self-pay
+H00119,2025-03-29,Emergency,Urgent,50-64,Male,159,1.4,0,0,Discharged,Other
+H00120,2025-04-11,Orthopedics,Elective,0-17,Female,18,2.5,1,0,Discharged,Public
+H00121,2025-04-24,General Medicine,Urgent,35-49,Other/Not recorded,47,3.6,1,0,Discharged,Private
+H00122,2025-05-07,General Medicine,Urgent,65+,Male,76,4.7,1,0,Discharged,Self-pay
+H00123,2025-05-20,Neurology,Elective,18-34,Female,105,5.8,1,0,Discharged,Other
+H00124,2025-06-02,Emergency,Urgent,50-64,Other/Not recorded,159,6.9,1,0,Discharged,Public
+H00125,2025-06-15,Cardiology,Urgent,0-17,Male,18,1.5,1,0,Discharged,Private
+H00126,2025-06-28,Orthopedics,Emergency,35-49,Female,47,3.7,1,0,Discharged,Self-pay
+H00127,2025-07-11,General Medicine,Urgent,65+,Other/Not recorded,76,3.7,1,0,Discharged,Other
+H00128,2025-07-24,General Medicine,Urgent,18-34,Male,105,4.8,1,0,Discharged,Public
+H00129,2025-08-06,Neurology,Elective,50-64,Female,134,5.9,1,0,Discharged,Private
+H00130,2025-08-19,Emergency,Emergency,0-17,Other/Not recorded,43,6.5,1,0,Discharged,Self-pay
+H00131,2025-09-01,Cardiology,Urgent,35-49,Male,47,1.6,1,0,Discharged,Other
+H00132,2025-09-14,Orthopedics,Elective,65+,Female,76,2.7,1,0,Discharged,Public
+H00133,2025-09-27,General Medicine,Emergency,18-34,Other/Not recorded,105,8.6,1,0,Discharged,Private
+H00134,2025-10-10,General Medicine,Urgent,50-64,Male,134,4.9,1,0,Discharged,Self-pay
+H00135,2025-10-23,Neurology,Elective,0-17,Female,18,6,1,0,Discharged,Other
+H00136,2025-11-05,Emergency,Urgent,35-49,Other/Not recorded,72,0.6,0,0,Discharged,Public
+H00137,2025-11-18,Cardiology,Urgent,65+,Male,76,1.7,1,1,Readmitted,Private
+H00138,2025-12-01,Orthopedics,Elective,18-34,Female,105,2.8,1,0,Discharged,Self-pay
+H00139,2025-12-14,General Medicine,Urgent,50-64,Other/Not recorded,134,3.9,1,0,Discharged,Other
+H00140,2025-12-27,Pediatrics,Emergency,0-17,Male,18,5,1,0,Discharged,Public
+H00141,2025-01-09,Neurology,Elective,35-49,Female,47,6.1,1,0,Discharged,Private
+H00142,2025-01-22,Emergency,Urgent,65+,Other/Not recorded,101,0.7,0,0,Discharged,Self-pay
+H00143,2025-02-04,Cardiology,Urgent,18-34,Male,105,1.8,1,0,Discharged,Other
+H00144,2025-02-17,Orthopedics,Elective,50-64,Female,134,2.9,1,0,Discharged,Public
+H00145,2025-03-02,General Medicine,Urgent,0-17,Other/Not recorded,18,4,1,0,Discharged,Private
+H00146,2025-03-15,Pediatrics,Urgent,35-49,Male,47,5.1,1,0,Discharged,Self-pay
+H00147,2025-03-28,Neurology,Emergency,65+,Female,76,1.4,0,0,Discharged,Other
+H00148,2025-04-10,Emergency,Urgent,18-34,Other/Not recorded,130,0.8,0,0,Discharged,Public
+H00149,2025-04-23,Cardiology,Urgent,50-64,Male,134,1.9,1,0,Discharged,Private
+H00150,2025-05-06,Orthopedics,Elective,0-17,Female,18,3,1,0,Discharged,Self-pay
+H00151,2025-05-19,General Medicine,Urgent,35-49,Other/Not recorded,47,4.1,1,0,Discharged,Other
+H00152,2025-06-01,Pediatrics,Urgent,65+,Male,76,5.2,1,0,Discharged,Public
+H00153,2025-06-14,Emergency,Urgent,18-34,Female,130,6.3,1,1,Readmitted,Private
+H00154,2025-06-27,Emergency,Urgent,50-64,Other/Not recorded,159,0.9,0,0,Discharged,Self-pay
+H00155,2025-07-10,Cardiology,Urgent,0-17,Male,18,2,1,0,Discharged,Other
+H00156,2025-07-23,Orthopedics,Elective,35-49,Female,47,3.1,1,0,Discharged,Public
+H00157,2025-08-05,General Medicine,Urgent,65+,Other/Not recorded,76,4.2,1,0,Discharged,Private
+H00158,2025-08-18,Pediatrics,Urgent,18-34,Male,105,5.3,1,1,Readmitted,Self-pay
+H00159,2025-08-31,Emergency,Urgent,50-64,Female,159,6.4,1,0,Discharged,Other
+H00160,2025-09-13,Emergency,Emergency,0-17,Other/Not recorded,43,2,1,0,Discharged,Public
+H00161,2025-09-26,Cardiology,Emergency,35-49,Male,47,2.7,1,0,Discharged,Private
+H00162,2025-10-09,Orthopedics,Elective,65+,Female,76,3.2,1,0,Discharged,Self-pay
+H00163,2025-10-22,General Medicine,Urgent,18-34,Other/Not recorded,105,4.3,1,0,Discharged,Other
+H00164,2025-11-04,Pediatrics,Urgent,50-64,Male,134,5.4,1,0,Discharged,Public
+H00165,2025-11-17,Emergency,Emergency,0-17,Female,43,5.5,1,0,Discharged,Private
+H00166,2025-11-30,Emergency,Urgent,35-49,Other/Not recorded,72,1.1,0,0,Discharged,Self-pay
+H00167,2025-12-13,Cardiology,Urgent,65+,Male,76,2.2,1,0,Discharged,Other
+H00168,2025-12-26,Orthopedics,Emergency,18-34,Female,105,7.6,1,0,Discharged,Public
+H00169,2025-01-08,General Medicine,Urgent,50-64,Other/Not recorded,134,4.4,1,1,Readmitted,Private
+H00170,2025-01-21,Neurology,Urgent,0-17,Male,18,5.5,1,0,Discharged,Self-pay
+H00171,2025-02-03,Emergency,Urgent,35-49,Female,72,6.6,1,0,Deceased,Other
+H00172,2025-02-16,Cardiology,Urgent,65+,Other/Not recorded,76,1.2,0,0,Discharged,Public
+H00173,2025-03-01,Orthopedics,Urgent,18-34,Male,105,2.3,1,0,Discharged,Private
+H00174,2025-03-14,General Medicine,Elective,50-64,Female,134,3.4,1,1,Readmitted,Self-pay
+H00175,2025-03-27,General Medicine,Emergency,0-17,Other/Not recorded,18,4,1,0,Discharged,Other
+H00176,2025-04-09,Neurology,Urgent,35-49,Male,47,5.6,1,0,Discharged,Public
+H00177,2025-04-22,Emergency,Urgent,65+,Female,101,6.7,1,0,Discharged,Private
+H00178,2025-05-05,Cardiology,Urgent,18-34,Other/Not recorded,105,1.3,0,0,Discharged,Self-pay
+H00179,2025-05-18,Orthopedics,Urgent,50-64,Male,134,2.4,1,1,Readmitted,Other
+H00180,2025-05-31,General Medicine,Elective,0-17,Female,18,3.5,1,0,Discharged,Public
+H00181,2025-06-13,General Medicine,Urgent,35-49,Other/Not recorded,47,4.6,1,0,Discharged,Private
+H00182,2025-06-26,Neurology,Emergency,65+,Male,76,8.9,1,0,Discharged,Self-pay
+H00183,2025-07-09,Emergency,Urgent,18-34,Female,130,6.8,1,0,Discharged,Other
+H00184,2025-07-22,Cardiology,Urgent,50-64,Other/Not recorded,134,1.4,0,0,Discharged,Public
+H00185,2025-08-04,Orthopedics,Urgent,0-17,Male,18,2.5,1,0,Discharged,Private
+H00186,2025-08-17,General Medicine,Elective,35-49,Female,47,3.6,1,0,Discharged,Self-pay
+H00187,2025-08-30,Pediatrics,Urgent,65+,Other/Not recorded,76,4.7,1,0,Transferred,Other
+H00188,2025-09-12,Neurology,Urgent,18-34,Male,105,5.8,1,0,Discharged,Public
+H00189,2025-09-25,Emergency,Urgent,50-64,Female,159,6.9,1,0,Discharged,Private
+H00190,2025-10-08,Cardiology,Urgent,0-17,Other/Not recorded,18,1.5,1,1,Readmitted,Self-pay
+H00191,2025-10-21,Orthopedics,Urgent,35-49,Male,47,2.6,1,0,Discharged,Other
+H00192,2025-11-03,General Medicine,Elective,65+,Female,76,3.7,1,0,Discharged,Public
+H00193,2025-11-16,Pediatrics,Urgent,18-34,Other/Not recorded,105,4.8,1,0,Discharged,Private
+H00194,2025-11-29,Neurology,Urgent,50-64,Male,134,5.9,1,0,Discharged,Self-pay
+H00195,2025-12-12,Emergency,Emergency,0-17,Female,43,1,0,1,Readmitted,Other
+H00196,2025-12-25,Cardiology,Emergency,35-49,Other/Not recorded,47,1.7,1,0,Discharged,Public
+H00197,2025-01-07,Orthopedics,Urgent,65+,Male,76,2.7,1,0,Discharged,Private
+H00198,2025-01-20,General Medicine,Elective,18-34,Female,105,3.8,1,0,Discharged,Self-pay
+H00199,2025-02-02,Pediatrics,Urgent,50-64,Other/Not recorded,134,4.9,1,0,Discharged,Other
+H00200,2025-02-15,Emergency,Emergency,0-17,Male,43,4.5,1,1,Readmitted,Public
+H00201,2025-02-28,Emergency,Urgent,35-49,Female,72,0.6,0,0,Discharged,Private
+H00202,2025-03-13,Cardiology,Urgent,65+,Other/Not recorded,76,1.7,1,0,Discharged,Self-pay
+H00203,2025-03-26,Orthopedics,Emergency,18-34,Male,105,6.6,1,0,Discharged,Other
+H00204,2025-04-08,General Medicine,Elective,50-64,Female,134,3.9,1,0,Discharged,Public
+H00205,2025-04-21,Pediatrics,Urgent,0-17,Other/Not recorded,18,5,1,0,Discharged,Private
+H00206,2025-05-04,Emergency,Urgent,35-49,Male,72,6.1,1,0,Discharged,Self-pay
+H00207,2025-05-17,Emergency,Urgent,65+,Female,101,0.7,0,0,Discharged,Other
+H00208,2025-05-30,Cardiology,Urgent,18-34,Other/Not recorded,105,1.8,1,0,Discharged,Public
+H00209,2025-06-12,Orthopedics,Urgent,50-64,Male,134,2.9,1,0,Discharged,Private
+H00210,2025-06-25,General Medicine,Emergency,0-17,Female,18,3,1,0,Discharged,Self-pay
+H00211,2025-07-08,Pediatrics,Urgent,35-49,Other/Not recorded,47,5.1,1,0,Discharged,Other
+H00212,2025-07-21,Emergency,Urgent,65+,Male,101,6.2,1,0,Discharged,Public
+H00213,2025-08-03,Emergency,Urgent,18-34,Female,130,0.8,0,0,Discharged,Private
+H00214,2025-08-16,Cardiology,Urgent,50-64,Other/Not recorded,134,1.9,1,0,Discharged,Self-pay
+H00215,2025-08-29,Orthopedics,Urgent,0-17,Male,18,3,1,0,Discharged,Other
+H00216,2025-09-11,General Medicine,Elective,35-49,Female,47,4.1,1,1,Readmitted,Public
+H00217,2025-09-24,Pediatrics,Emergency,65+,Other/Not recorded,76,7.9,1,0,Discharged,Private
+H00218,2025-10-07,Emergency,Urgent,18-34,Male,130,6.3,1,0,Discharged,Self-pay
+H00219,2025-10-20,Emergency,Urgent,50-64,Female,159,0.9,0,0,Discharged,Other
+H00220,2025-11-02,Orthopedics,Urgent,0-17,Other/Not recorded,18,2,1,0,Discharged,Public
+H00221,2025-11-15,General Medicine,Urgent,35-49,Male,47,3.1,1,0,Discharged,Private
+H00222,2025-11-28,General Medicine,Elective,65+,Female,76,4.2,1,0,Discharged,Self-pay
+H00223,2025-12-11,Neurology,Urgent,18-34,Other/Not recorded,105,5.3,1,0,Discharged,Other
+H00224,2025-12-24,Emergency,Urgent,50-64,Male,159,6.4,1,0,Discharged,Public
+H00225,2025-01-06,Cardiology,Elective,0-17,Female,18,1,0,0,Discharged,Private
+H00226,2025-01-19,Orthopedics,Urgent,35-49,Other/Not recorded,47,2.1,1,0,Discharged,Self-pay
+H00227,2025-02-01,General Medicine,Urgent,65+,Male,76,3.2,1,0,Discharged,Other
+H00228,2025-02-14,General Medicine,Elective,18-34,Female,105,4.3,1,0,Discharged,Public
+H00229,2025-02-27,Neurology,Urgent,50-64,Other/Not recorded,134,5.4,1,0,Discharged,Private
+H00230,2025-03-12,Emergency,Emergency,0-17,Male,43,8.5,1,0,Discharged,Self-pay
+H00231,2025-03-25,Cardiology,Emergency,35-49,Female,47,0.7,0,0,Discharged,Other
+H00232,2025-04-07,Orthopedics,Urgent,65+,Other/Not recorded,76,2.2,1,0,Discharged,Public
+H00233,2025-04-20,General Medicine,Urgent,18-34,Male,105,3.3,1,0,Discharged,Private
+H00234,2025-05-03,General Medicine,Elective,50-64,Female,134,4.4,1,0,Discharged,Self-pay
+H00235,2025-05-16,Neurology,Urgent,0-17,Other/Not recorded,18,5.5,1,0,Discharged,Other
+H00236,2025-05-29,Emergency,Urgent,35-49,Male,72,6.6,1,0,Discharged,Public
+H00237,2025-06-11,Cardiology,Elective,65+,Female,76,1.2,0,1,Readmitted,Private
+H00238,2025-06-24,Orthopedics,Emergency,18-34,Other/Not recorded,105,5.6,1,0,Discharged,Self-pay
+H00239,2025-07-07,General Medicine,Urgent,50-64,Male,134,3.4,1,0,Discharged,Other
+H00240,2025-07-20,Pediatrics,Elective,0-17,Female,18,4.5,1,0,Discharged,Public
+H00241,2025-08-02,Neurology,Urgent,35-49,Other/Not recorded,47,5.6,1,0,Discharged,Private
+H00242,2025-08-15,Emergency,Urgent,65+,Male,101,6.7,1,0,Discharged,Self-pay
+H00243,2025-08-28,Cardiology,Elective,18-34,Female,105,1.3,0,0,Discharged,Other
+H00244,2025-09-10,Orthopedics,Urgent,50-64,Other/Not recorded,134,2.4,1,0,Discharged,Public
+H00245,2025-09-23,General Medicine,Emergency,0-17,Male,18,2,1,0,Discharged,Private
+H00246,2025-10-06,Pediatrics,Elective,35-49,Female,47,4.6,1,0,Discharged,Self-pay
+H00247,2025-10-19,Neurology,Urgent,65+,Other/Not recorded,76,5.7,1,0,Discharged,Other
+H00248,2025-11-01,Emergency,Urgent,18-34,Male,130,6.8,1,0,Discharged,Public
+H00249,2025-11-14,Cardiology,Elective,50-64,Female,134,1.4,0,0,Discharged,Private
+H00250,2025-11-27,Orthopedics,Urgent,0-17,Other/Not recorded,18,2.5,1,0,Discharged,Self-pay
+H00251,2025-12-10,General Medicine,Urgent,35-49,Male,47,3.6,1,0,Discharged,Other
+H00252,2025-12-23,Pediatrics,Emergency,65+,Female,76,6.9,1,0,Discharged,Public
+H00253,2025-01-05,Emergency,Urgent,18-34,Other/Not recorded,130,5.8,1,1,Readmitted,Private
+H00254,2025-01-18,Emergency,Urgent,50-64,Male,159,6.9,1,0,Discharged,Self-pay
+H00255,2025-01-31,Cardiology,Elective,0-17,Female,18,1.5,1,0,Discharged,Other
+H00256,2025-02-13,Orthopedics,Urgent,35-49,Other/Not recorded,47,2.6,1,0,Discharged,Public
+H00257,2025-02-26,General Medicine,Urgent,65+,Male,76,3.7,1,0,Discharged,Private
+H00258,2025-03-11,Pediatrics,Elective,18-34,Female,105,4.8,1,1,Readmitted,Self-pay
+H00259,2025-03-24,Emergency,Urgent,50-64,Other/Not recorded,159,5.9,1,0,Discharged,Other
+H00260,2025-04-06,Emergency,Emergency,0-17,Male,43,4,1,0,Discharged,Public
+H00261,2025-04-19,Cardiology,Elective,35-49,Female,47,1.6,1,0,Discharged,Private
+H00262,2025-05-02,Orthopedics,Urgent,65+,Other/Not recorded,76,2.7,1,0,Discharged,Self-pay
+H00263,2025-05-15,General Medicine,Urgent,18-34,Male,105,3.8,1,0,Discharged,Other
+H00264,2025-05-28,Pediatrics,Elective,50-64,Female,134,4.9,1,0,Discharged,Public
+H00265,2025-06-10,Emergency,Emergency,0-17,Other/Not recorded,43,7.5,1,0,Discharged,Private
+H00266,2025-06-23,Emergency,Urgent,35-49,Male,72,0.6,0,0,Discharged,Self-pay
+H00267,2025-07-06,Cardiology,Elective,65+,Female,76,1.7,1,0,Discharged,Other
+H00268,2025-07-19,Orthopedics,Urgent,18-34,Other/Not recorded,105,2.8,1,0,Discharged,Public
+H00269,2025-08-01,General Medicine,Urgent,50-64,Male,134,3.9,1,1,Readmitted,Private
+H00270,2025-08-14,Neurology,Elective,0-17,Female,18,5,1,0,Discharged,Self-pay
+H00271,2025-08-27,Emergency,Urgent,35-49,Other/Not recorded,72,6.1,1,0,Deceased,Other
+H00272,2025-09-09,Cardiology,Urgent,65+,Male,76,0.7,0,0,Discharged,Public
+H00273,2025-09-22,Orthopedics,Emergency,18-34,Female,105,4.6,1,0,Discharged,Private
+H00274,2025-10-05,General Medicine,Urgent,50-64,Other/Not recorded,134,2.9,1,1,Readmitted,Self-pay
+H00275,2025-10-18,General Medicine,Urgent,0-17,Male,18,4,1,0,Discharged,Other
+H00276,2025-10-31,Neurology,Elective,35-49,Female,47,5.1,1,0,Discharged,Public
+H00277,2025-11-13,Emergency,Urgent,65+,Other/Not recorded,101,6.2,1,0,Discharged,Private
+H00278,2025-11-26,Cardiology,Urgent,18-34,Male,105,0.8,0,0,Discharged,Self-pay
+H00279,2025-12-09,Orthopedics,Elective,50-64,Female,134,1.9,1,1,Readmitted,Other
+H00280,2025-12-22,General Medicine,Emergency,0-17,Other/Not recorded,18,1,0,0,Discharged,Public
+H00281,2025-01-04,General Medicine,Urgent,35-49,Male,47,4.1,1,0,Discharged,Private
+H00282,2025-01-17,Neurology,Elective,65+,Female,76,5.2,1,0,Discharged,Self-pay
+H00283,2025-01-30,Emergency,Urgent,18-34,Other/Not recorded,130,6.3,1,0,Discharged,Other
+H00284,2025-02-12,Cardiology,Urgent,50-64,Male,134,0.9,0,0,Discharged,Public
+H00285,2025-02-25,Orthopedics,Elective,0-17,Female,18,2,1,0,Discharged,Private
+H00286,2025-03-10,General Medicine,Urgent,35-49,Other/Not recorded,47,3.1,1,0,Discharged,Self-pay
+H00287,2025-03-23,Pediatrics,Emergency,65+,Male,76,5.9,1,0,Transferred,Other
+H00288,2025-04-05,Neurology,Elective,18-34,Female,105,5.3,1,0,Discharged,Public
+H00289,2025-04-18,Emergency,Urgent,50-64,Other/Not recorded,159,6.4,1,0,Discharged,Private
+H00290,2025-05-01,Cardiology,Urgent,0-17,Male,18,1,0,1,Readmitted,Self-pay
+H00291,2025-05-14,Orthopedics,Elective,35-49,Female,47,2.1,1,0,Discharged,Other
+H00292,2025-05-27,General Medicine,Urgent,65+,Other/Not recorded,76,3.2,1,0,Discharged,Public
+H00293,2025-06-09,Pediatrics,Urgent,18-34,Male,105,4.3,1,0,Discharged,Private
+H00294,2025-06-22,Neurology,Emergency,50-64,Female,134,2.3,1,0,Discharged,Self-pay
+H00295,2025-07-05,Emergency,Emergency,0-17,Other/Not recorded,43,3,1,1,Readmitted,Other
+H00296,2025-07-18,Cardiology,Urgent,35-49,Male,47,1.1,0,0,Discharged,Public
+H00297,2025-07-31,Orthopedics,Elective,65+,Female,76,2.2,1,0,Discharged,Private
+H00298,2025-08-13,General Medicine,Urgent,18-34,Other/Not recorded,105,3.3,1,0,Discharged,Self-pay
+H00299,2025-08-26,Pediatrics,Urgent,50-64,Male,134,4.4,1,0,Discharged,Other
+H00300,2025-09-08,Emergency,Emergency,0-17,Female,43,6.5,1,1,Readmitted,Public
+H00301,2025-09-21,Emergency,Urgent,35-49,Other/Not recorded,72,6.6,1,0,Discharged,Private
+H00302,2025-10-04,Cardiology,Urgent,65+,Male,76,1.2,0,0,Discharged,Self-pay
+H00303,2025-10-17,Orthopedics,Elective,18-34,Female,105,2.3,1,0,Discharged,Other
+H00304,2025-10-30,General Medicine,Urgent,50-64,Other/Not recorded,134,3.4,1,0,Discharged,Public
+H00305,2025-11-12,Pediatrics,Urgent,0-17,Male,18,4.5,1,0,Discharged,Private
+H00306,2025-11-25,Emergency,Urgent,35-49,Female,72,5.6,1,0,Discharged,Self-pay
+H00307,2025-12-08,Emergency,Urgent,65+,Other/Not recorded,101,6.7,1,0,Discharged,Other
+H00308,2025-12-21,Cardiology,Emergency,18-34,Male,105,3.6,1,0,Discharged,Public
+H00309,2025-01-03,Orthopedics,Elective,50-64,Female,134,2.4,1,0,Discharged,Private
+H00310,2025-01-16,General Medicine,Urgent,0-17,Other/Not recorded,18,3.5,1,0,Discharged,Self-pay
+H00311,2025-01-29,Pediatrics,Urgent,35-49,Male,47,4.6,1,0,Discharged,Other
+H00312,2025-02-11,Emergency,Urgent,65+,Female,101,5.7,1,0,Discharged,Public
+H00313,2025-02-24,Emergency,Urgent,18-34,Other/Not recorded,130,6.8,1,0,Discharged,Private
+H00314,2025-03-09,Cardiology,Urgent,50-64,Male,134,1.4,0,0,Discharged,Self-pay
+H00315,2025-03-22,Orthopedics,Emergency,0-17,Female,18,8.5,1,0,Discharged,Other
+H00316,2025-04-04,General Medicine,Urgent,35-49,Other/Not recorded,47,3.6,1,1,Readmitted,Public
+H00317,2025-04-17,Pediatrics,Urgent,65+,Male,76,4.7,1,0,Discharged,Private
+H00318,2025-04-30,Emergency,Urgent,18-34,Female,130,5.8,1,0,Discharged,Self-pay
+H00319,2025-05-13,Emergency,Urgent,50-64,Other/Not recorded,159,6.9,1,0,Discharged,Other
+H00320,2025-05-26,Orthopedics,Urgent,0-17,Male,18,1.5,1,0,Discharged,Public
+H00321,2025-06-08,General Medicine,Elective,35-49,Female,47,2.6,1,0,Discharged,Private
+H00322,2025-06-21,General Medicine,Emergency,65+,Other/Not recorded,76,4.9,1,0,Discharged,Self-pay
+H00323,2025-07-04,Neurology,Urgent,18-34,Male,105,4.8,1,0,Discharged,Other
+H00324,2025-07-17,Emergency,Urgent,50-64,Female,159,5.9,1,0,Discharged,Public
+H00325,2025-07-30,Cardiology,Urgent,0-17,Other/Not recorded,18,0.5,0,0,Discharged,Private
+H00326,2025-08-12,Orthopedics,Urgent,35-49,Male,47,1.6,1,0,Discharged,Self-pay
+H00327,2025-08-25,General Medicine,Elective,65+,Female,76,2.7,1,0,Discharged,Other
+H00328,2025-09-07,General Medicine,Urgent,18-34,Other/Not recorded,105,3.8,1,0,Discharged,Public
+H00329,2025-09-20,Neurology,Emergency,50-64,Male,134,1.3,0,0,Discharged,Private
+H00330,2025-10-03,Emergency,Emergency,0-17,Female,43,2,1,0,Discharged,Self-pay
+H00331,2025-10-16,Cardiology,Urgent,35-49,Other/Not recorded,47,0.6,0,0,Discharged,Other
+H00332,2025-10-29,Orthopedics,Urgent,65+,Male,76,1.7,1,0,Discharged,Public
+H00333,2025-11-11,General Medicine,Elective,18-34,Female,105,2.8,1,0,Discharged,Private
+H00334,2025-11-24,General Medicine,Urgent,50-64,Other/Not recorded,134,3.9,1,0,Discharged,Self-pay
+H00335,2025-12-07,Neurology,Urgent,0-17,Male,18,5,1,0,Discharged,Other
+H00336,2025-12-20,Emergency,Urgent,35-49,Female,72,6.1,1,0,Discharged,Public
+H00337,2025-01-02,Cardiology,Urgent,65+,Other/Not recorded,76,0.7,0,1,Readmitted,Private
+H00338,2025-01-15,Orthopedics,Urgent,18-34,Male,105,1.8,1,0,Discharged,Self-pay
+H00339,2025-01-28,General Medicine,Elective,50-64,Female,134,2.9,1,0,Discharged,Other
+H00340,2025-02-10,Pediatrics,Urgent,0-17,Other/Not recorded,18,4,1,0,Discharged,Public
+H00341,2025-02-23,Neurology,Urgent,35-49,Male,47,5.1,1,0,Discharged,Private
+H00342,2025-03-08,Emergency,Urgent,65+,Female,101,6.2,1,0,Discharged,Self-pay
+H00343,2025-03-21,Cardiology,Emergency,18-34,Other/Not recorded,105,2.6,1,0,Discharged,Other
+H00344,2025-04-03,Orthopedics,Urgent,50-64,Male,134,1.9,1,0,Discharged,Public
+H00345,2025-04-16,General Medicine,Elective,0-17,Female,18,3,1,0,Discharged,Private
+H00346,2025-04-29,Pediatrics,Urgent,35-49,Other/Not recorded,47,4.1,1,0,Discharged,Self-pay
+H00347,2025-05-12,Neurology,Urgent,65+,Male,76,5.2,1,0,Discharged,Other
+H00348,2025-05-25,Emergency,Urgent,18-34,Female,130,6.3,1,0,Discharged,Public
+H00349,2025-06-07,Cardiology,Urgent,50-64,Other/Not recorded,134,0.9,0,0,Discharged,Private
+H00350,2025-06-20,Orthopedics,Emergency,0-17,Male,18,7.5,1,0,Discharged,Self-pay
+H00351,2025-07-03,General Medicine,Elective,35-49,Female,47,3.1,1,0,Discharged,Other
+H00352,2025-07-16,Pediatrics,Urgent,65+,Other/Not recorded,76,4.2,1,0,Discharged,Public
+H00353,2025-07-29,Emergency,Urgent,18-34,Male,130,5.3,1,1,Readmitted,Private
+H00354,2025-08-11,Emergency,Urgent,50-64,Female,159,6.4,1,0,Discharged,Self-pay
+H00355,2025-08-24,Cardiology,Urgent,0-17,Other/Not recorded,18,1,0,0,Discharged,Other
+H00356,2025-09-06,Orthopedics,Urgent,35-49,Male,47,2.1,1,0,Discharged,Public
+H00357,2025-09-19,General Medicine,Emergency,65+,Female,76,3.9,1,0,Discharged,Private
+H00358,2025-10-02,Pediatrics,Urgent,18-34,Other/Not recorded,105,4.3,1,1,Readmitted,Self-pay
+H00359,2025-10-15,Emergency,Urgent,50-64,Male,159,5.4,1,0,Discharged,Other
+H00360,2025-10-28,Emergency,Emergency,0-17,Female,43,6,1,0,Discharged,Public
+H00361,2025-11-10,Cardiology,Urgent,35-49,Other/Not recorded,47,1.1,0,0,Discharged,Private
+H00362,2025-11-23,Orthopedics,Urgent,65+,Male,76,2.2,1,0,Discharged,Self-pay
+H00363,2025-12-06,General Medicine,Elective,18-34,Female,105,3.3,1,0,Discharged,Other
+H00364,2025-12-19,Pediatrics,Emergency,50-64,Other/Not recorded,134,8.8,1,0,Discharged,Public
+H00365,2025-01-01,Emergency,Emergency,0-17,Male,43,1,0,0,Discharged,Private
+H00366,2025-01-14,Emergency,Urgent,35-49,Female,72,6.6,1,0,Discharged,Self-pay
+H00367,2025-01-27,Cardiology,Urgent,65+,Other/Not recorded,76,1.2,0,0,Discharged,Other
+H00368,2025-02-09,Orthopedics,Urgent,18-34,Male,105,2.3,1,0,Discharged,Public
+H00369,2025-02-22,General Medicine,Elective,50-64,Female,134,3.4,1,1,Readmitted,Private
+H00370,2025-03-07,Neurology,Urgent,0-17,Other/Not recorded,18,4.5,1,0,Discharged,Self-pay
+H00371,2025-03-20,Emergency,Urgent,35-49,Male,72,5.6,1,0,Deceased,Other
+H00372,2025-04-02,Cardiology,Elective,65+,Female,76,6.7,1,0,Discharged,Public
+H00373,2025-04-15,Orthopedics,Urgent,18-34,Other/Not recorded,105,1.3,0,0,Discharged,Private
+H00374,2025-04-28,General Medicine,Urgent,50-64,Male,134,2.4,1,1,Readmitted,Self-pay
+H00375,2025-05-11,General Medicine,Elective,0-17,Female,18,3.5,1,0,Discharged,Other
+H00376,2025-05-24,Neurology,Urgent,35-49,Other/Not recorded,47,4.6,1,0,Discharged,Public
+H00377,2025-06-06,Emergency,Urgent,65+,Male,101,5.7,1,0,Discharged,Private
+H00378,2025-06-19,Cardiology,Emergency,18-34,Female,105,1.6,1,0,Discharged,Self-pay
+H00379,2025-07-02,Orthopedics,Urgent,50-64,Other/Not recorded,134,1.4,0,1,Readmitted,Other
+H00380,2025-07-15,General Medicine,Urgent,0-17,Male,18,2.5,1,0,Discharged,Public
+H00381,2025-07-28,General Medicine,Elective,35-49,Female,47,3.6,1,0,Discharged,Private
+H00382,2025-08-10,Neurology,Urgent,65+,Other/Not recorded,76,4.7,1,0,Discharged,Self-pay
+H00383,2025-08-23,Emergency,Urgent,18-34,Male,130,5.8,1,0,Discharged,Other
+H00384,2025-09-05,Cardiology,Elective,50-64,Female,134,6.9,1,0,Discharged,Public
+H00385,2025-09-18,Orthopedics,Emergency,0-17,Other/Not recorded,18,6.5,1,0,Discharged,Private
+H00386,2025-10-01,General Medicine,Urgent,35-49,Male,47,2.6,1,0,Discharged,Self-pay
+H00387,2025-10-14,Pediatrics,Elective,65+,Female,76,3.7,1,0,Transferred,Other
+H00388,2025-10-27,Neurology,Urgent,18-34,Other/Not recorded,105,4.8,1,0,Discharged,Public
+H00389,2025-11-09,Emergency,Urgent,50-64,Male,159,5.9,1,0,Discharged,Private
+H00390,2025-11-22,Cardiology,Elective,0-17,Female,18,0.5,0,1,Readmitted,Self-pay
+H00391,2025-12-05,Orthopedics,Urgent,35-49,Other/Not recorded,47,1.6,1,0,Discharged,Other
+H00392,2025-12-18,General Medicine,Emergency,65+,Male,76,2.9,1,0,Discharged,Public
+H00393,2025-12-31,Pediatrics,Elective,18-34,Female,105,3.8,1,0,Discharged,Private
+H00394,2025-01-13,Neurology,Urgent,50-64,Other/Not recorded,134,4.9,1,0,Discharged,Self-pay
+H00395,2025-01-26,Emergency,Emergency,0-17,Male,43,5,1,1,Readmitted,Other
+H00396,2025-02-08,Cardiology,Elective,35-49,Female,47,0.6,0,0,Discharged,Public
+H00397,2025-02-21,Orthopedics,Urgent,65+,Other/Not recorded,76,1.7,1,0,Discharged,Private
+H00398,2025-03-06,General Medicine,Urgent,18-34,Male,105,2.8,1,0,Discharged,Self-pay
+H00399,2025-03-19,Pediatrics,Emergency,50-64,Female,134,7.8,1,0,Discharged,Other
+H00400,2025-04-01,Emergency,Emergency,0-17,Other/Not recorded,43,8.5,1,1,Readmitted,Public
+H00401,2025-04-14,Emergency,Urgent,35-49,Male,72,6.1,1,0,Discharged,Private
+H00402,2025-04-27,Cardiology,Elective,65+,Female,76,0.7,0,0,Discharged,Self-pay
+H00403,2025-05-10,Orthopedics,Urgent,18-34,Other/Not recorded,105,1.8,1,0,Discharged,Other
+H00404,2025-05-23,General Medicine,Urgent,50-64,Male,134,2.9,1,0,Discharged,Public
+H00405,2025-06-05,Pediatrics,Elective,0-17,Female,18,4,1,0,Discharged,Private
+H00406,2025-06-18,Emergency,Urgent,35-49,Other/Not recorded,72,5.1,1,0,Discharged,Self-pay
+H00407,2025-07-01,Emergency,Urgent,65+,Male,101,6.2,1,0,Discharged,Other
+H00408,2025-07-14,Cardiology,Elective,18-34,Female,105,0.8,0,0,Discharged,Public
+H00409,2025-07-27,Orthopedics,Urgent,50-64,Other/Not recorded,134,1.9,1,0,Discharged,Private
+H00410,2025-08-09,General Medicine,Urgent,0-17,Male,18,3,1,0,Discharged,Self-pay
+H00411,2025-08-22,Pediatrics,Elective,35-49,Female,47,4.1,1,0,Discharged,Other
+H00412,2025-09-04,Emergency,Urgent,65+,Other/Not recorded,101,5.2,1,0,Discharged,Public
+H00413,2025-09-17,Emergency,Urgent,18-34,Male,130,6.3,1,0,Discharged,Private
+H00414,2025-09-30,Cardiology,Elective,50-64,Female,134,0.9,0,0,Discharged,Self-pay
+H00415,2025-10-13,Orthopedics,Urgent,0-17,Other/Not recorded,18,2,1,0,Discharged,Other
+H00416,2025-10-26,General Medicine,Urgent,35-49,Male,47,3.1,1,1,Readmitted,Public
+H00417,2025-11-08,Pediatrics,Elective,65+,Female,76,4.2,1,0,Discharged,Private
+H00418,2025-11-21,Emergency,Urgent,18-34,Other/Not recorded,130,5.3,1,0,Discharged,Self-pay
+H00419,2025-12-04,Emergency,Urgent,50-64,Male,159,6.4,1,0,Discharged,Other
+H00420,2025-12-17,Orthopedics,Emergency,0-17,Female,18,5.5,1,0,Discharged,Public
+H00421,2025-12-30,General Medicine,Urgent,35-49,Other/Not recorded,47,2.1,1,0,Discharged,Private
+H00422,2025-01-12,General Medicine,Urgent,65+,Male,76,3.2,1,0,Discharged,Self-pay
+H00423,2025-01-25,Neurology,Elective,18-34,Female,105,4.3,1,0,Discharged,Other
+H00424,2025-02-07,Emergency,Urgent,50-64,Other/Not recorded,159,5.4,1,0,Discharged,Public
+H00425,2025-02-20,Cardiology,Urgent,0-17,Male,18,6.5,1,0,Discharged,Private
+H00426,2025-03-05,Orthopedics,Elective,35-49,Female,47,1.1,0,0,Discharged,Self-pay
+H00427,2025-03-18,General Medicine,Emergency,65+,Other/Not recorded,76,1.9,1,0,Discharged,Other
+H00428,2025-03-31,General Medicine,Urgent,18-34,Male,105,3.3,1,0,Discharged,Public
+H00429,2025-04-13,Neurology,Elective,50-64,Female,134,4.4,1,0,Discharged,Private
+H00430,2025-04-26,Emergency,Emergency,0-17,Other/Not recorded,43,4,1,0,Discharged,Self-pay
+H00431,2025-05-09,Cardiology,Urgent,35-49,Male,47,6.6,1,0,Discharged,Other
+H00432,2025-05-22,Orthopedics,Elective,65+,Female,76,1.2,0,0,Discharged,Public
+H00433,2025-06-04,General Medicine,Urgent,18-34,Other/Not recorded,105,2.3,1,0,Discharged,Private
+H00434,2025-06-17,General Medicine,Emergency,50-64,Male,134,6.8,1,0,Discharged,Self-pay
+H00435,2025-06-30,Neurology,Elective,0-17,Female,18,4.5,1,0,Discharged,Other
+H00436,2025-07-13,Emergency,Urgent,35-49,Other/Not recorded,72,5.6,1,0,Discharged,Public
+H00437,2025-07-26,Cardiology,Urgent,65+,Male,76,6.7,1,1,Readmitted,Private
+H00438,2025-08-08,Orthopedics,Elective,18-34,Female,105,1.3,0,0,Discharged,Self-pay
+H00439,2025-08-21,General Medicine,Urgent,50-64,Other/Not recorded,134,2.4,1,0,Discharged,Other
+H00440,2025-09-03,Pediatrics,Urgent,0-17,Male,18,3.5,1,0,Discharged,Public
+H00441,2025-09-16,Neurology,Emergency,35-49,Female,47,3.2,1,0,Discharged,Private
+H00442,2025-09-29,Emergency,Urgent,65+,Other/Not recorded,101,5.7,1,0,Discharged,Self-pay
+H00443,2025-10-12,Cardiology,Urgent,18-34,Male,105,6.8,1,0,Discharged,Other
+H00444,2025-10-25,Orthopedics,Elective,50-64,Female,134,1.4,0,0,Discharged,Public
+H00445,2025-11-07,General Medicine,Urgent,0-17,Other/Not recorded,18,2.5,1,0,Discharged,Private
+H00446,2025-11-20,Pediatrics,Urgent,35-49,Male,47,3.6,1,0,Discharged,Self-pay
+H00447,2025-12-03,Neurology,Elective,65+,Female,76,4.7,1,0,Discharged,Other
+H00448,2025-12-16,Emergency,Urgent,18-34,Other/Not recorded,130,5.8,1,0,Discharged,Public
+H00449,2025-12-29,Cardiology,Urgent,50-64,Male,134,6.9,1,0,Discharged,Private
+H00450,2025-01-11,Orthopedics,Elective,0-17,Female,18,1.5,1,0,Discharged,Self-pay
+H00451,2025-01-24,General Medicine,Urgent,35-49,Other/Not recorded,47,2.6,1,0,Discharged,Other
+H00452,2025-02-06,Pediatrics,Urgent,65+,Male,76,3.7,1,0,Discharged,Public
+H00453,2025-02-19,Emergency,Urgent,18-34,Female,130,4.8,1,1,Readmitted,Private
+H00454,2025-03-04,Emergency,Urgent,50-64,Other/Not recorded,159,5.9,1,0,Discharged,Self-pay
+H00455,2025-03-17,Cardiology,Emergency,0-17,Male,18,4.5,1,0,Discharged,Other
+H00456,2025-03-30,Orthopedics,Elective,35-49,Female,47,1.6,1,0,Discharged,Public
+H00457,2025-04-12,General Medicine,Urgent,65+,Other/Not recorded,76,2.7,1,0,Discharged,Private
+H00458,2025-04-25,Pediatrics,Urgent,18-34,Male,105,3.8,1,1,Readmitted,Self-pay
+H00459,2025-05-08,Emergency,Urgent,50-64,Female,159,4.9,1,0,Discharged,Other
+H00460,2025-05-21,Emergency,Emergency,0-17,Other/Not recorded,43,8,1,0,Discharged,Public
+H00461,2025-06-03,Cardiology,Urgent,35-49,Male,47,0.6,0,0,Discharged,Private
+H00462,2025-06-16,Orthopedics,Emergency,65+,Female,76,0.9,0,0,Discharged,Self-pay
+H00463,2025-06-29,General Medicine,Urgent,18-34,Other/Not recorded,105,2.8,1,0,Discharged,Other
+H00464,2025-07-12,Pediatrics,Urgent,50-64,Male,134,3.9,1,0,Discharged,Public
+H00465,2025-07-25,Emergency,Emergency,0-17,Female,43,3,1,0,Discharged,Private
+H00466,2025-08-07,Emergency,Urgent,35-49,Other/Not recorded,72,6.1,1,0,Discharged,Self-pay
+H00467,2025-08-20,Cardiology,Urgent,65+,Male,76,0.7,0,0,Discharged,Other
+H00468,2025-09-02,Orthopedics,Elective,18-34,Female,105,1.8,1,0,Discharged,Public
+H00469,2025-09-15,General Medicine,Emergency,50-64,Other/Not recorded,134,5.8,1,1,Readmitted,Private
+H00470,2025-09-28,Neurology,Urgent,0-17,Male,18,4,1,0,Discharged,Self-pay
+H00471,2025-10-11,Emergency,Urgent,35-49,Female,72,5.1,1,0,Deceased,Other
+H00472,2025-10-24,Cardiology,Urgent,65+,Other/Not recorded,76,6.2,1,0,Discharged,Public
+H00473,2025-11-06,Orthopedics,Urgent,18-34,Male,105,0.8,0,0,Discharged,Private
+H00474,2025-11-19,General Medicine,Elective,50-64,Female,134,1.9,1,1,Readmitted,Self-pay
+H00475,2025-12-02,General Medicine,Urgent,0-17,Other/Not recorded,18,3,1,0,Discharged,Other
+H00476,2025-12-15,Neurology,Emergency,35-49,Male,47,2.2,1,0,Discharged,Public
+H00477,2025-12-28,Emergency,Urgent,65+,Female,101,5.2,1,0,Discharged,Private
+H00478,2025-01-10,Cardiology,Urgent,18-34,Other/Not recorded,105,6.3,1,0,Discharged,Self-pay
+H00479,2025-01-23,Orthopedics,Urgent,50-64,Male,134,0.9,0,1,Readmitted,Other
+H00480,2025-02-05,General Medicine,Elective,0-17,Female,18,2,1,0,Discharged,Public
+H00481,2025-02-18,General Medicine,Urgent,35-49,Other/Not recorded,47,3.1,1,0,Discharged,Private
+H00482,2025-03-03,Neurology,Urgent,65+,Male,76,4.2,1,0,Discharged,Self-pay
+H00483,2025-03-16,Emergency,Urgent,18-34,Female,130,5.3,1,0,Discharged,Other
+H00484,2025-03-29,Cardiology,Urgent,50-64,Other/Not recorded,134,6.4,1,0,Discharged,Public
+H00485,2025-04-11,Orthopedics,Urgent,0-17,Male,18,1,0,0,Discharged,Private
+H00486,2025-04-24,General Medicine,Elective,35-49,Female,47,2.1,1,0,Discharged,Self-pay
+H00487,2025-05-07,Pediatrics,Urgent,65+,Other/Not recorded,76,3.2,1,0,Transferred,Other
+H00488,2025-05-20,Neurology,Urgent,18-34,Male,105,4.3,1,0,Discharged,Public
+H00489,2025-06-02,Emergency,Urgent,50-64,Female,159,5.4,1,0,Discharged,Private
+H00490,2025-06-15,Cardiology,Emergency,0-17,Other/Not recorded,18,3.5,1,1,Readmitted,Self-pay
+H00491,2025-06-28,Orthopedics,Urgent,35-49,Male,47,1.1,0,0,Discharged,Other
+H00492,2025-07-11,General Medicine,Elective,65+,Female,76,2.2,1,0,Discharged,Public
+H00493,2025-07-24,Pediatrics,Urgent,18-34,Other/Not recorded,105,3.3,1,0,Discharged,Private
+H00494,2025-08-06,Neurology,Urgent,50-64,Male,134,4.4,1,0,Discharged,Self-pay
+H00495,2025-08-19,Emergency,Emergency,0-17,Female,43,7,1,1,Readmitted,Other
+H00496,2025-09-01,Cardiology,Urgent,35-49,Other/Not recorded,47,6.6,1,0,Discharged,Public
+H00497,2025-09-14,Orthopedics,Emergency,65+,Male,76,8.4,1,0,Discharged,Private
+H00498,2025-09-27,General Medicine,Elective,18-34,Female,105,2.3,1,0,Discharged,Self-pay
+H00499,2025-10-10,Pediatrics,Urgent,50-64,Other/Not recorded,134,3.4,1,0,Discharged,Other
+H00500,2025-10-23,Emergency,Emergency,0-17,Male,43,2,1,1,Readmitted,Public
+H00501,2025-11-05,Emergency,Urgent,35-49,Female,72,5.6,1,0,Discharged,Private
+H00502,2025-11-18,Cardiology,Urgent,65+,Other/Not recorded,76,6.7,1,0,Discharged,Self-pay
+H00503,2025-12-01,Orthopedics,Urgent,18-34,Male,105,1.3,0,0,Discharged,Other
+H00504,2025-12-14,General Medicine,Emergency,50-64,Female,134,4.8,1,0,Discharged,Public
+H00505,2025-12-27,Pediatrics,Urgent,0-17,Other/Not recorded,18,3.5,1,0,Discharged,Private
+H00506,2025-01-09,Emergency,Urgent,35-49,Male,72,4.6,1,0,Discharged,Self-pay
+H00507,2025-01-22,Emergency,Urgent,65+,Female,101,5.7,1,0,Discharged,Other
+H00508,2025-02-04,Cardiology,Urgent,18-34,Other/Not recorded,105,6.8,1,0,Discharged,Public
+H00509,2025-02-17,Orthopedics,Urgent,50-64,Male,134,1.4,0,0,Discharged,Private
+H00510,2025-03-02,General Medicine,Elective,0-17,Female,18,2.5,1,0,Discharged,Self-pay
+H00511,2025-03-15,Pediatrics,Emergency,35-49,Other/Not recorded,47,1.2,0,0,Discharged,Other
+H00512,2025-03-28,Emergency,Urgent,65+,Male,101,4.7,1,0,Discharged,Public
+H00513,2025-04-10,Emergency,Urgent,18-34,Female,130,5.8,1,0,Discharged,Private
+H00514,2025-04-23,Cardiology,Urgent,50-64,Other/Not recorded,134,6.9,1,0,Discharged,Self-pay
+H00515,2025-05-06,Orthopedics,Urgent,0-17,Male,18,1.5,1,0,Discharged,Other
+H00516,2025-05-19,General Medicine,Elective,35-49,Female,47,2.6,1,1,Readmitted,Public
+H00517,2025-06-01,Pediatrics,Urgent,65+,Other/Not recorded,76,3.7,1,0,Discharged,Private
+H00518,2025-06-14,Emergency,Urgent,18-34,Male,130,4.8,1,0,Discharged,Self-pay
+H00519,2025-06-27,Emergency,Urgent,50-64,Female,159,5.9,1,0,Discharged,Other
+H00520,2025-07-10,Orthopedics,Urgent,0-17,Other/Not recorded,18,0.5,0,0,Discharged,Public
+H00521,2025-07-23,General Medicine,Urgent,35-49,Male,47,1.6,1,0,Discharged,Private
+H00522,2025-08-05,General Medicine,Elective,65+,Female,76,2.7,1,0,Discharged,Self-pay
+H00523,2025-08-18,Neurology,Urgent,18-34,Other/Not recorded,105,3.8,1,0,Discharged,Other
+H00524,2025-08-31,Emergency,Urgent,50-64,Male,159,4.9,1,0,Discharged,Public
+H00525,2025-09-13,Cardiology,Emergency,0-17,Female,18,2.5,1,0,Discharged,Private
+H00526,2025-09-26,Orthopedics,Urgent,35-49,Other/Not recorded,47,0.6,0,0,Discharged,Self-pay
+H00527,2025-10-09,General Medicine,Urgent,65+,Male,76,1.7,1,0,Discharged,Other
+H00528,2025-10-22,General Medicine,Elective,18-34,Female,105,2.8,1,0,Discharged,Public
+H00529,2025-11-04,Neurology,Urgent,50-64,Other/Not recorded,134,3.9,1,0,Discharged,Private
+H00530,2025-11-17,Emergency,Emergency,0-17,Male,43,6,1,0,Discharged,Self-pay
+H00531,2025-11-30,Cardiology,Elective,35-49,Female,47,6.1,1,0,Discharged,Other
+H00532,2025-12-13,Orthopedics,Emergency,65+,Other/Not recorded,76,7.4,1,0,Discharged,Public
+H00533,2025-12-26,General Medicine,Urgent,18-34,Male,105,1.8,1,0,Discharged,Private
+H00534,2025-01-08,General Medicine,Elective,50-64,Female,134,2.9,1,0,Discharged,Self-pay
+H00535,2025-01-21,Neurology,Urgent,0-17,Other/Not recorded,18,4,1,0,Discharged,Other
+H00536,2025-02-03,Emergency,Urgent,35-49,Male,72,5.1,1,0,Discharged,Public
+H00537,2025-02-16,Cardiology,Elective,65+,Female,76,6.2,1,1,Readmitted,Private
+H00538,2025-03-01,Orthopedics,Urgent,18-34,Other/Not recorded,105,0.8,0,0,Discharged,Self-pay
+H00539,2025-03-14,General Medicine,Emergency,50-64,Male,134,3.8,1,0,Discharged,Other
+H00540,2025-03-27,Pediatrics,Elective,0-17,Female,18,3,1,0,Discharged,Public
+H00541,2025-04-09,Neurology,Urgent,35-49,Other/Not recorded,47,4.1,1,0,Discharged,Private
+H00542,2025-04-22,Emergency,Urgent,65+,Male,101,5.2,1,0,Discharged,Self-pay
+H00543,2025-05-05,Cardiology,Elective,18-34,Female,105,6.3,1,0,Discharged,Other
+H00544,2025-05-18,Orthopedics,Urgent,50-64,Other/Not recorded,134,0.9,0,0,Discharged,Public
+H00545,2025-05-31,General Medicine,Urgent,0-17,Male,18,2,1,0,Discharged,Private
+H00546,2025-06-13,Pediatrics,Emergency,35-49,Female,47,8.7,1,0,Discharged,Self-pay
+H00547,2025-06-26,Neurology,Urgent,65+,Other/Not recorded,76,4.2,1,0,Discharged,Other
+H00548,2025-07-09,Emergency,Urgent,18-34,Male,130,5.3,1,0,Discharged,Public
+H00549,2025-07-22,Cardiology,Elective,50-64,Female,134,6.4,1,0,Discharged,Private
+H00550,2025-08-04,Orthopedics,Urgent,0-17,Other/Not recorded,18,1,0,0,Discharged,Self-pay
+H00551,2025-08-17,General Medicine,Urgent,35-49,Male,47,2.1,1,0,Discharged,Other
+H00552,2025-08-30,Pediatrics,Elective,65+,Female,76,3.2,1,0,Discharged,Public
+H00553,2025-09-12,Emergency,Urgent,18-34,Other/Not recorded,130,4.3,1,1,Readmitted,Private
+H00554,2025-09-25,Emergency,Urgent,50-64,Male,159,5.4,1,0,Discharged,Self-pay
+H00555,2025-10-08,Cardiology,Elective,0-17,Female,18,6.5,1,0,Discharged,Other
+H00556,2025-10-21,Orthopedics,Urgent,35-49,Other/Not recorded,47,1.1,0,0,Discharged,Public
+H00557,2025-11-03,General Medicine,Urgent,65+,Male,76,2.2,1,0,Discharged,Private
+H00558,2025-11-16,Pediatrics,Elective,18-34,Female,105,3.3,1,1,Readmitted,Self-pay
+H00559,2025-11-29,Emergency,Urgent,50-64,Other/Not recorded,159,4.4,1,0,Discharged,Other
+H00560,2025-12-12,Emergency,Emergency,0-17,Male,43,1.5,1,0,Discharged,Public
+H00561,2025-12-25,Cardiology,Elective,35-49,Female,47,6.6,1,0,Discharged,Private
+H00562,2025-01-07,Orthopedics,Urgent,65+,Other/Not recorded,76,1.2,0,0,Discharged,Self-pay
+H00563,2025-01-20,General Medicine,Urgent,18-34,Male,105,2.3,1,0,Discharged,Other
+H00564,2025-02-02,Pediatrics,Elective,50-64,Female,134,3.4,1,0,Discharged,Public
+H00565,2025-02-15,Emergency,Emergency,0-17,Other/Not recorded,43,5,1,0,Discharged,Private
+H00566,2025-02-28,Emergency,Urgent,35-49,Male,72,5.6,1,0,Discharged,Self-pay
+H00567,2025-03-13,Cardiology,Emergency,65+,Female,76,6.4,1,0,Discharged,Other
+H00568,2025-03-26,Orthopedics,Urgent,18-34,Other/Not recorded,105,1.3,0,0,Discharged,Public
+H00569,2025-04-08,General Medicine,Urgent,50-64,Male,134,2.4,1,1,Readmitted,Private
+H00570,2025-04-21,Neurology,Elective,0-17,Female,18,3.5,1,0,Discharged,Self-pay
+H00571,2025-05-04,Emergency,Urgent,35-49,Other/Not recorded,72,4.6,1,0,Deceased,Other
+H00572,2025-05-17,Cardiology,Urgent,65+,Male,76,5.7,1,0,Discharged,Public
+H00573,2025-05-30,Orthopedics,Elective,18-34,Female,105,6.8,1,0,Discharged,Private
+H00574,2025-06-12,General Medicine,Emergency,50-64,Other/Not recorded,134,2.8,1,1,Readmitted,Self-pay
+H00575,2025-06-25,General Medicine,Urgent,0-17,Male,18,2.5,1,0,Discharged,Other
+H00576,2025-07-08,Neurology,Elective,35-49,Female,47,3.6,1,0,Discharged,Public
+H00577,2025-07-21,Emergency,Urgent,65+,Other/Not recorded,101,4.7,1,0,Discharged,Private
+H00578,2025-08-03,Cardiology,Urgent,18-34,Male,105,5.8,1,0,Discharged,Self-pay
+H00579,2025-08-16,Orthopedics,Elective,50-64,Female,134,6.9,1,1,Readmitted,Other
+H00580,2025-08-29,General Medicine,Urgent,0-17,Other/Not recorded,18,1.5,1,0,Discharged,Public
+H00581,2025-09-11,General Medicine,Emergency,35-49,Male,47,7.7,1,0,Discharged,Private
+H00582,2025-09-24,Neurology,Elective,65+,Female,76,3.7,1,0,Discharged,Self-pay
+H00583,2025-10-07,Emergency,Urgent,18-34,Other/Not recorded,130,4.8,1,0,Discharged,Other
+H00584,2025-10-20,Cardiology,Urgent,50-64,Male,134,5.9,1,0,Discharged,Public
+H00585,2025-11-02,Orthopedics,Elective,0-17,Female,18,0.5,0,0,Discharged,Private
+H00586,2025-11-15,General Medicine,Urgent,35-49,Other/Not recorded,47,1.6,1,0,Discharged,Self-pay
+H00587,2025-11-28,Pediatrics,Urgent,65+,Male,76,2.7,1,0,Transferred,Other
+H00588,2025-12-11,Neurology,Emergency,18-34,Female,105,4.1,1,0,Discharged,Public
+H00589,2025-12-24,Emergency,Urgent,50-64,Other/Not recorded,159,4.9,1,0,Discharged,Private
+H00590,2025-01-06,Cardiology,Urgent,0-17,Male,18,6,1,1,Readmitted,Self-pay
+H00591,2025-01-19,Orthopedics,Elective,35-49,Female,47,0.6,0,0,Discharged,Other
+H00592,2025-02-01,General Medicine,Urgent,65+,Other/Not recorded,76,1.7,1,0,Discharged,Public
+H00593,2025-02-14,Pediatrics,Urgent,18-34,Male,105,2.8,1,0,Discharged,Private
+H00594,2025-02-27,Neurology,Elective,50-64,Female,134,3.9,1,0,Discharged,Self-pay
+H00595,2025-03-12,Emergency,Emergency,0-17,Other/Not recorded,43,0.5,0,1,Readmitted,Other
+H00596,2025-03-25,Cardiology,Urgent,35-49,Male,47,6.1,1,0,Discharged,Public
+H00597,2025-04-07,Orthopedics,Elective,65+,Female,76,0.7,0,0,Discharged,Private
+H00598,2025-04-20,General Medicine,Urgent,18-34,Other/Not recorded,105,1.8,1,0,Discharged,Self-pay
+H00599,2025-05-03,Pediatrics,Urgent,50-64,Male,134,2.9,1,0,Discharged,Other
+H00600,2025-05-16,Emergency,Emergency,0-17,Female,43,4,1,1,Readmitted,Public
+H00601,2025-05-29,Emergency,Urgent,35-49,Other/Not recorded,72,5.1,1,0,Discharged,Private
+H00602,2025-06-11,Cardiology,Emergency,65+,Male,76,5.4,1,0,Discharged,Self-pay
+H00603,2025-06-24,Orthopedics,Elective,18-34,Female,105,0.8,0,0,Discharged,Other
+H00604,2025-07-07,General Medicine,Urgent,50-64,Other/Not recorded,134,1.9,1,0,Discharged,Public
+H00605,2025-07-20,Pediatrics,Urgent,0-17,Male,18,3,1,0,Discharged,Private
+H00606,2025-08-02,Emergency,Urgent,35-49,Female,72,4.1,1,0,Discharged,Self-pay
+H00607,2025-08-15,Emergency,Urgent,65+,Other/Not recorded,101,5.2,1,0,Discharged,Other
+H00608,2025-08-28,Cardiology,Urgent,18-34,Male,105,6.3,1,0,Discharged,Public
+H00609,2025-09-10,Orthopedics,Emergency,50-64,Female,134,1.8,1,0,Discharged,Private
+H00610,2025-09-23,General Medicine,Urgent,0-17,Other/Not recorded,18,2,1,0,Discharged,Self-pay
+H00611,2025-10-06,Pediatrics,Urgent,35-49,Male,47,3.1,1,0,Discharged,Other
+H00612,2025-10-19,Emergency,Urgent,65+,Female,101,4.2,1,0,Discharged,Public
+H00613,2025-11-01,Emergency,Urgent,18-34,Other/Not recorded,130,5.3,1,0,Discharged,Private
+H00614,2025-11-14,Cardiology,Urgent,50-64,Male,134,6.4,1,0,Discharged,Self-pay
+H00615,2025-11-27,Orthopedics,Elective,0-17,Female,18,1,0,0,Discharged,Other
+H00616,2025-12-10,General Medicine,Emergency,35-49,Other/Not recorded,47,6.7,1,1,Readmitted,Public
+H00617,2025-12-23,Pediatrics,Urgent,65+,Male,76,3.2,1,0,Discharged,Private
+H00618,2025-01-05,Emergency,Urgent,18-34,Female,130,4.3,1,0,Discharged,Self-pay
+H00619,2025-01-18,Emergency,Urgent,50-64,Other/Not recorded,159,5.4,1,0,Discharged,Other
+H00620,2025-01-31,Orthopedics,Urgent,0-17,Male,18,6.5,1,0,Discharged,Public
+H00621,2025-02-13,General Medicine,Elective,35-49,Female,47,1.1,0,0,Discharged,Private
+H00622,2025-02-26,General Medicine,Urgent,65+,Other/Not recorded,76,2.2,1,0,Discharged,Self-pay
+H00623,2025-03-11,Neurology,Emergency,18-34,Male,105,3.1,1,0,Discharged,Other
+H00624,2025-03-24,Emergency,Urgent,50-64,Female,159,4.4,1,0,Discharged,Public
+H00625,2025-04-06,Cardiology,Urgent,0-17,Other/Not recorded,18,5.5,1,0,Discharged,Private
+H00626,2025-04-19,Orthopedics,Urgent,35-49,Male,47,6.6,1,0,Discharged,Self-pay
+H00627,2025-05-02,General Medicine,Elective,65+,Female,76,1.2,0,0,Discharged,Other
+H00628,2025-05-15,General Medicine,Urgent,18-34,Other/Not recorded,105,2.3,1,0,Discharged,Public
+H00629,2025-05-28,Neurology,Urgent,50-64,Male,134,3.4,1,0,Discharged,Private
+H00630,2025-06-10,Emergency,Emergency,0-17,Female,43,8,1,0,Discharged,Self-pay
+H00631,2025-06-23,Cardiology,Urgent,35-49,Other/Not recorded,47,5.6,1,0,Discharged,Other
+H00632,2025-07-06,Orthopedics,Urgent,65+,Male,76,6.7,1,0,Discharged,Public
+H00633,2025-07-19,General Medicine,Elective,18-34,Female,105,1.3,0,0,Discharged,Private
+H00634,2025-08-01,General Medicine,Urgent,50-64,Other/Not recorded,134,2.4,1,0,Discharged,Self-pay
+H00635,2025-08-14,Neurology,Urgent,0-17,Male,18,3.5,1,0,Discharged,Other
+H00636,2025-08-27,Emergency,Urgent,35-49,Female,72,4.6,1,0,Discharged,Public
+H00637,2025-09-09,Cardiology,Emergency,65+,Other/Not recorded,76,4.4,1,1,Readmitted,Private
+H00638,2025-09-22,Orthopedics,Urgent,18-34,Male,105,6.8,1,0,Discharged,Self-pay
+H00639,2025-10-05,General Medicine,Elective,50-64,Female,134,1.4,0,0,Discharged,Other
+H00640,2025-10-18,Pediatrics,Urgent,0-17,Other/Not recorded,18,2.5,1,0,Discharged,Public
+H00641,2025-10-31,Neurology,Urgent,35-49,Male,47,3.6,1,0,Discharged,Private
+H00642,2025-11-13,Emergency,Urgent,65+,Female,101,4.7,1,0,Discharged,Self-pay
+H00643,2025-11-26,Cardiology,Urgent,18-34,Other/Not recorded,105,5.8,1,0,Discharged,Other
+H00644,2025-12-09,Orthopedics,Emergency,50-64,Male,134,0.8,0,0,Discharged,Public
+H00645,2025-12-22,General Medicine,Elective,0-17,Female,18,1.5,1,0,Discharged,Private
+H00646,2025-01-04,Pediatrics,Urgent,35-49,Other/Not recorded,47,2.6,1,0,Discharged,Self-pay
+H00647,2025-01-17,Neurology,Urgent,65+,Male,76,3.7,1,0,Discharged,Other
+H00648,2025-01-30,Emergency,Urgent,18-34,Female,130,4.8,1,0,Discharged,Public
+H00649,2025-02-12,Cardiology,Urgent,50-64,Other/Not recorded,134,5.9,1,0,Discharged,Private
+H00650,2025-02-25,Orthopedics,Urgent,0-17,Male,18,0.5,0,0,Discharged,Self-pay
+H00651,2025-03-10,General Medicine,Emergency,35-49,Female,47,5.7,1,0,Discharged,Other
+H00652,2025-03-23,Pediatrics,Urgent,65+,Other/Not recorded,76,2.7,1,0,Discharged,Public
+H00653,2025-04-05,Emergency,Urgent,18-34,Male,130,3.8,1,1,Readmitted,Private
+H00654,2025-04-18,Emergency,Urgent,50-64,Female,159,4.9,1,0,Discharged,Self-pay
+H00655,2025-05-01,Cardiology,Urgent,0-17,Other/Not recorded,18,6,1,0,Discharged,Other
+H00656,2025-05-14,Orthopedics,Urgent,35-49,Male,47,0.6,0,0,Discharged,Public
+H00657,2025-05-27,General Medicine,Elective,65+,Female,76,1.7,1,0,Discharged,Private
+H00658,2025-06-09,Pediatrics,Emergency,18-34,Other/Not recorded,105,2.1,1,1,Readmitted,Self-pay
+H00659,2025-06-22,Emergency,Urgent,50-64,Male,159,3.9,1,0,Discharged,Other
+H00660,2025-07-05,Emergency,Emergency,0-17,Female,43,3.5,1,0,Discharged,Public
+H00661,2025-07-18,Cardiology,Urgent,35-49,Other/Not recorded,47,6.1,1,0,Discharged,Private
+H00662,2025-07-31,Orthopedics,Urgent,65+,Male,76,0.7,0,0,Discharged,Self-pay
+H00663,2025-08-13,General Medicine,Elective,18-34,Female,105,1.8,1,0,Discharged,Other
+H00664,2025-08-26,Pediatrics,Urgent,50-64,Other/Not recorded,134,2.9,1,0,Discharged,Public
+H00665,2025-09-08,Emergency,Emergency,0-17,Male,43,7,1,0,Discharged,Private
+H00666,2025-09-21,Emergency,Urgent,35-49,Female,72,5.1,1,0,Discharged,Self-pay
+H00667,2025-10-04,Cardiology,Urgent,65+,Other/Not recorded,76,6.2,1,0,Discharged,Other
+H00668,2025-10-17,Orthopedics,Urgent,18-34,Male,105,0.8,0,0,Discharged,Public
+H00669,2025-10-30,General Medicine,Elective,50-64,Female,134,1.9,1,1,Readmitted,Private
+H00670,2025-11-12,Neurology,Urgent,0-17,Other/Not recorded,18,3,1,0,Discharged,Self-pay
+H00671,2025-11-25,Emergency,Urgent,35-49,Male,72,4.1,1,0,Deceased,Other
+H00672,2025-12-08,Cardiology,Emergency,65+,Female,76,3.4,1,0,Discharged,Public
+H00673,2025-12-21,Orthopedics,Urgent,18-34,Other/Not recorded,105,6.3,1,0,Discharged,Private
+H00674,2025-01-03,General Medicine,Urgent,50-64,Male,134,0.9,0,1,Readmitted,Self-pay
+H00675,2025-01-16,General Medicine,Elective,0-17,Female,18,2,1,0,Discharged,Other
+H00676,2025-01-29,Neurology,Urgent,35-49,Other/Not recorded,47,3.1,1,0,Discharged,Public
+H00677,2025-02-11,Emergency,Urgent,65+,Male,101,4.2,1,0,Discharged,Private
+H00678,2025-02-24,Cardiology,Elective,18-34,Female,105,5.3,1,0,Discharged,Self-pay
+H00679,2025-03-09,Orthopedics,Emergency,50-64,Other/Not recorded,134,8.3,1,1,Readmitted,Other
+H00680,2025-03-22,General Medicine,Urgent,0-17,Male,18,1,0,0,Discharged,Public
+H00681,2025-04-04,General Medicine,Elective,35-49,Female,47,2.1,1,0,Discharged,Private
+H00682,2025-04-17,Neurology,Urgent,65+,Other/Not recorded,76,3.2,1,0,Discharged,Self-pay
+H00683,2025-04-30,Emergency,Urgent,18-34,Male,130,4.3,1,0,Discharged,Other
+H00684,2025-05-13,Cardiology,Elective,50-64,Female,134,5.4,1,0,Discharged,Public
+H00685,2025-05-26,Orthopedics,Urgent,0-17,Other/Not recorded,18,6.5,1,0,Discharged,Private
+H00686,2025-06-08,General Medicine,Emergency,35-49,Male,47,4.7,1,0,Discharged,Self-pay
+H00687,2025-06-21,Pediatrics,Elective,65+,Female,76,2.2,1,0,Transferred,Other
+H00688,2025-07-04,Neurology,Urgent,18-34,Other/Not recorded,105,3.3,1,0,Discharged,Public
+H00689,2025-07-17,Emergency,Urgent,50-64,Male,159,4.4,1,0,Discharged,Private
+H00690,2025-07-30,Cardiology,Elective,0-17,Female,18,5.5,1,1,Readmitted,Self-pay
+H00691,2025-08-12,Orthopedics,Urgent,35-49,Other/Not recorded,47,6.6,1,0,Discharged,Other
+H00692,2025-08-25,General Medicine,Urgent,65+,Male,76,1.2,0,0,Discharged,Public
+H00693,2025-09-07,Pediatrics,Emergency,18-34,Female,105,1.1,0,0,Discharged,Private
+H00694,2025-09-20,Neurology,Urgent,50-64,Other/Not recorded,134,3.4,1,0,Discharged,Self-pay
+H00695,2025-10-03,Emergency,Emergency,0-17,Male,43,2.5,1,1,Readmitted,Other
+H00696,2025-10-16,Cardiology,Elective,35-49,Female,47,5.6,1,0,Discharged,Public
+H00697,2025-10-29,Orthopedics,Urgent,65+,Other/Not recorded,76,6.7,1,0,Discharged,Private
+H00698,2025-11-11,General Medicine,Urgent,18-34,Male,105,1.3,0,0,Discharged,Self-pay
+H00699,2025-11-24,Pediatrics,Elective,50-64,Female,134,2.4,1,0,Discharged,Other
+H00700,2025-12-07,Emergency,Emergency,0-17,Other/Not recorded,43,6,1,1,Readmitted,Public
+H00701,2025-12-20,Emergency,Urgent,35-49,Male,72,4.6,1,0,Discharged,Private
+H00702,2025-01-02,Cardiology,Elective,65+,Female,76,5.7,1,0,Discharged,Self-pay
+H00703,2025-01-15,Orthopedics,Urgent,18-34,Other/Not recorded,105,6.8,1,0,Discharged,Other
+H00704,2025-01-28,General Medicine,Urgent,50-64,Male,134,1.4,0,0,Discharged,Public
+H00705,2025-02-10,Pediatrics,Elective,0-17,Female,18,2.5,1,0,Discharged,Private
+H00706,2025-02-23,Emergency,Urgent,35-49,Other/Not recorded,72,3.6,1,0,Discharged,Self-pay
+H00707,2025-03-08,Emergency,Urgent,65+,Male,101,4.7,1,0,Discharged,Other
+H00708,2025-03-21,Cardiology,Elective,18-34,Female,105,5.8,1,0,Discharged,Public
+H00709,2025-04-03,Orthopedics,Urgent,50-64,Other/Not recorded,134,6.9,1,0,Discharged,Private
+H00710,2025-04-16,General Medicine,Urgent,0-17,Male,18,1.5,1,0,Discharged,Self-pay
+H00711,2025-04-29,Pediatrics,Elective,35-49,Female,47,2.6,1,0,Discharged,Other
+H00712,2025-05-12,Emergency,Urgent,65+,Other/Not recorded,101,3.7,1,0,Discharged,Public
+H00713,2025-05-25,Emergency,Urgent,18-34,Male,130,4.8,1,0,Discharged,Private
+H00714,2025-06-07,Cardiology,Emergency,50-64,Female,134,7.3,1,0,Discharged,Self-pay
+H00715,2025-06-20,Orthopedics,Urgent,0-17,Other/Not recorded,18,0.5,0,0,Discharged,Other
+H00716,2025-07-03,General Medicine,Urgent,35-49,Male,47,1.6,1,1,Readmitted,Public
+H00717,2025-07-16,Pediatrics,Elective,65+,Female,76,2.7,1,0,Discharged,Private
+H00718,2025-07-29,Emergency,Urgent,18-34,Other/Not recorded,130,3.8,1,0,Discharged,Self-pay
+H00719,2025-08-11,Emergency,Urgent,50-64,Male,159,4.9,1,0,Discharged,Other
+H00720,2025-08-24,Orthopedics,Elective,0-17,Female,18,6,1,0,Discharged,Public
+H00721,2025-09-06,General Medicine,Emergency,35-49,Other/Not recorded,47,3.7,1,0,Discharged,Private
+H00722,2025-09-19,General Medicine,Urgent,65+,Male,76,1.7,1,0,Discharged,Self-pay
+H00723,2025-10-02,Neurology,Elective,18-34,Female,105,2.8,1,0,Discharged,Other
+H00724,2025-10-15,Emergency,Urgent,50-64,Other/Not recorded,159,3.9,1,0,Discharged,Public
+H00725,2025-10-28,Cardiology,Urgent,0-17,Male,18,5,1,0,Discharged,Private
+H00726,2025-11-10,Orthopedics,Elective,35-49,Female,47,6.1,1,0,Discharged,Self-pay
+H00727,2025-11-23,General Medicine,Urgent,65+,Other/Not recorded,76,0.7,0,0,Discharged,Other
+H00728,2025-12-06,General Medicine,Emergency,18-34,Male,105,8.6,1,0,Discharged,Public
+H00729,2025-12-19,Neurology,Elective,50-64,Female,134,2.9,1,0,Discharged,Private
+H00730,2025-01-01,Emergency,Emergency,0-17,Other/Not recorded,43,1.5,1,0,Discharged,Self-pay
+H00731,2025-01-14,Cardiology,Urgent,35-49,Male,47,5.1,1,0,Discharged,Other
+H00732,2025-01-27,Orthopedics,Elective,65+,Female,76,6.2,1,0,Discharged,Public
+H00733,2025-02-09,General Medicine,Urgent,18-34,Other/Not recorded,105,0.8,0,0,Discharged,Private
+H00734,2025-02-22,General Medicine,Urgent,50-64,Male,134,1.9,1,0,Discharged,Self-pay
+H00735,2025-03-07,Neurology,Emergency,0-17,Female,18,5,1,0,Discharged,Other
+H00736,2025-03-20,Emergency,Urgent,35-49,Other/Not recorded,72,4.1,1,0,Discharged,Public
+H00737,2025-04-02,Cardiology,Urgent,65+,Male,76,5.2,1,1,Readmitted,Private
+H00738,2025-04-15,Orthopedics,Elective,18-34,Female,105,6.3,1,0,Discharged,Self-pay
+H00739,2025-04-28,General Medicine,Urgent,50-64,Other/Not recorded,134,0.9,0,0,Discharged,Other
+H00740,2025-05-11,Pediatrics,Urgent,0-17,Male,18,2,1,0,Discharged,Public
+H00741,2025-05-24,Neurology,Elective,35-49,Female,47,3.1,1,0,Discharged,Private
+H00742,2025-06-06,Emergency,Urgent,65+,Other/Not recorded,101,4.2,1,0,Discharged,Self-pay
+H00743,2025-06-19,Cardiology,Urgent,18-34,Male,105,5.3,1,0,Discharged,Other
+H00744,2025-07-02,Orthopedics,Elective,50-64,Female,134,6.4,1,0,Discharged,Public
+H00745,2025-07-15,General Medicine,Urgent,0-17,Other/Not recorded,18,1,0,0,Discharged,Private
+H00746,2025-07-28,Pediatrics,Urgent,35-49,Male,47,2.1,1,0,Discharged,Self-pay
+H00747,2025-08-10,Neurology,Elective,65+,Female,76,3.2,1,0,Discharged,Other
+H00748,2025-08-23,Emergency,Urgent,18-34,Other/Not recorded,130,4.3,1,0,Discharged,Public
+H00749,2025-09-05,Cardiology,Emergency,50-64,Male,134,6.3,1,0,Discharged,Private
+H00750,2025-09-18,Orthopedics,Elective,0-17,Female,18,6.5,1,0,Discharged,Self-pay
+H00751,2025-10-01,General Medicine,Urgent,35-49,Other/Not recorded,47,1.1,0,0,Discharged,Other
+H00752,2025-10-14,Pediatrics,Urgent,65+,Male,76,2.2,1,0,Discharged,Public
+H00753,2025-10-27,Emergency,Urgent,18-34,Female,130,3.3,1,1,Readmitted,Private
+H00754,2025-11-09,Emergency,Urgent,50-64,Other/Not recorded,159,4.4,1,0,Discharged,Self-pay
+H00755,2025-11-22,Cardiology,Urgent,0-17,Male,18,5.5,1,0,Discharged,Other
+H00756,2025-12-05,Orthopedics,Emergency,35-49,Female,47,2.7,1,0,Discharged,Public
+H00757,2025-12-18,General Medicine,Urgent,65+,Other/Not recorded,76,1.2,0,0,Discharged,Private
+H00758,2025-12-31,Pediatrics,Urgent,18-34,Male,105,2.3,1,1,Readmitted,Self-pay
+H00759,2025-01-13,Emergency,Urgent,50-64,Female,159,3.4,1,0,Discharged,Other
+H00760,2025-01-26,Emergency,Emergency,0-17,Other/Not recorded,43,5.5,1,0,Discharged,Public
+H00761,2025-02-08,Cardiology,Urgent,35-49,Male,47,5.6,1,0,Discharged,Private
+H00762,2025-02-21,Orthopedics,Elective,65+,Female,76,6.7,1,0,Discharged,Self-pay
+H00763,2025-03-06,General Medicine,Emergency,18-34,Other/Not recorded,105,7.6,1,0,Discharged,Other
+H00764,2025-03-19,Pediatrics,Urgent,50-64,Male,134,2.4,1,0,Discharged,Public
+H00765,2025-04-01,Emergency,Emergency,0-17,Female,43,0.5,0,0,Discharged,Private
+H00766,2025-04-14,Emergency,Urgent,35-49,Other/Not recorded,72,4.6,1,0,Discharged,Self-pay
+H00767,2025-04-27,Cardiology,Urgent,65+,Male,76,5.7,1,0,Discharged,Other
+H00768,2025-05-10,Orthopedics,Elective,18-34,Female,105,6.8,1,0,Discharged,Public
+H00769,2025-05-23,General Medicine,Urgent,50-64,Other/Not recorded,134,1.4,0,1,Readmitted,Private
+H00770,2025-06-05,Neurology,Emergency,0-17,Male,18,4,1,0,Discharged,Self-pay
+H00771,2025-06-18,Emergency,Urgent,35-49,Female,72,3.6,1,0,Deceased,Other
+H00772,2025-07-01,Cardiology,Urgent,65+,Other/Not recorded,76,4.7,1,0,Discharged,Public
+H00773,2025-07-14,Orthopedics,Urgent,18-34,Male,105,5.8,1,0,Discharged,Private
+H00774,2025-07-27,General Medicine,Elective,50-64,Female,134,6.9,1,1,Readmitted,Self-pay
+H00775,2025-08-09,General Medicine,Urgent,0-17,Other/Not recorded,18,1.5,1,0,Discharged,Other
+H00776,2025-08-22,Neurology,Urgent,35-49,Male,47,2.6,1,0,Discharged,Public
+H00777,2025-09-04,Emergency,Urgent,65+,Female,101,3.7,1,0,Discharged,Private
+H00778,2025-09-17,Cardiology,Urgent,18-34,Other/Not recorded,105,4.8,1,0,Discharged,Self-pay
+H00779,2025-09-30,Orthopedics,Urgent,50-64,Male,134,5.9,1,1,Readmitted,Other
+H00780,2025-10-13,General Medicine,Elective,0-17,Female,18,0.5,0,0,Discharged,Public
+H00781,2025-10-26,General Medicine,Urgent,35-49,Other/Not recorded,47,1.6,1,0,Discharged,Private
+H00782,2025-11-08,Neurology,Urgent,65+,Male,76,2.7,1,0,Discharged,Self-pay
+H00783,2025-11-21,Emergency,Urgent,18-34,Female,130,3.8,1,0,Discharged,Other
+H00784,2025-12-04,Cardiology,Emergency,50-64,Other/Not recorded,134,5.3,1,0,Discharged,Public
+H00785,2025-12-17,Orthopedics,Urgent,0-17,Male,18,6,1,0,Discharged,Private
+H00786,2025-12-30,General Medicine,Elective,35-49,Female,47,0.6,0,0,Discharged,Self-pay
+H00787,2025-01-12,Pediatrics,Urgent,65+,Other/Not recorded,76,1.7,1,0,Transferred,Other
+H00788,2025-01-25,Neurology,Urgent,18-34,Male,105,2.8,1,0,Discharged,Public
+H00789,2025-02-07,Emergency,Urgent,50-64,Female,159,3.9,1,0,Discharged,Private
+H00790,2025-02-20,Cardiology,Urgent,0-17,Other/Not recorded,18,5,1,1,Readmitted,Self-pay
+H00791,2025-03-05,Orthopedics,Emergency,35-49,Male,47,1.7,1,0,Discharged,Other
+H00792,2025-03-18,General Medicine,Elective,65+,Female,76,0.7,0,0,Discharged,Public
+H00793,2025-03-31,Pediatrics,Urgent,18-34,Other/Not recorded,105,1.8,1,0,Discharged,Private
+H00794,2025-04-13,Neurology,Urgent,50-64,Male,134,2.9,1,0,Discharged,Self-pay
+H00795,2025-04-26,Emergency,Emergency,0-17,Female,43,4.5,1,1,Readmitted,Other
+H00796,2025-05-09,Cardiology,Urgent,35-49,Other/Not recorded,47,5.1,1,0,Discharged,Public
+H00797,2025-05-22,Orthopedics,Urgent,65+,Male,76,6.2,1,0,Discharged,Private
+H00798,2025-06-04,General Medicine,Emergency,18-34,Female,105,6.6,1,0,Discharged,Self-pay
+H00799,2025-06-17,Pediatrics,Urgent,50-64,Other/Not recorded,134,1.9,1,0,Discharged,Other
+H00800,2025-06-30,Emergency,Emergency,0-17,Male,43,8,1,1,Readmitted,Public
+H00801,2025-07-13,Emergency,Urgent,35-49,Female,72,4.1,1,0,Discharged,Private
+H00802,2025-07-26,Cardiology,Urgent,65+,Other/Not recorded,76,5.2,1,0,Discharged,Self-pay
+H00803,2025-08-08,Orthopedics,Urgent,18-34,Male,105,6.3,1,0,Discharged,Other
+H00804,2025-08-21,General Medicine,Elective,50-64,Female,134,0.9,0,0,Discharged,Public
+H00805,2025-09-03,Pediatrics,Emergency,0-17,Other/Not recorded,18,3,1,0,Discharged,Private
+H00806,2025-09-16,Emergency,Urgent,35-49,Male,72,3.1,1,0,Discharged,Self-pay
+H00807,2025-09-29,Emergency,Urgent,65+,Female,101,4.2,1,0,Discharged,Other
+H00808,2025-10-12,Cardiology,Urgent,18-34,Other/Not recorded,105,5.3,1,0,Discharged,Public
+H00809,2025-10-25,Orthopedics,Urgent,50-64,Male,134,6.4,1,0,Discharged,Private
+H00810,2025-11-07,General Medicine,Elective,0-17,Female,18,1,0,0,Discharged,Self-pay
+H00811,2025-11-20,Pediatrics,Urgent,35-49,Other/Not recorded,47,2.1,1,0,Discharged,Other
+H00812,2025-12-03,Emergency,Urgent,65+,Male,101,3.2,1,0,Discharged,Public
+H00813,2025-12-16,Emergency,Urgent,18-34,Female,130,4.3,1,0,Discharged,Private
+H00814,2025-12-29,Cardiology,Urgent,50-64,Other/Not recorded,134,5.4,1,0,Discharged,Self-pay
+H00815,2025-01-11,Orthopedics,Urgent,0-17,Male,18,6.5,1,0,Discharged,Other
+H00816,2025-01-24,General Medicine,Elective,35-49,Female,47,1.1,0,1,Readmitted,Public
+H00817,2025-02-06,Pediatrics,Urgent,65+,Other/Not recorded,76,2.2,1,0,Discharged,Private
+H00818,2025-02-19,Emergency,Urgent,18-34,Male,130,3.3,1,0,Discharged,Self-pay
+H00819,2025-03-04,Emergency,Urgent,50-64,Female,159,4.4,1,0,Discharged,Other
+H00820,2025-03-17,Orthopedics,Urgent,0-17,Other/Not recorded,18,5.5,1,0,Discharged,Public
+H00821,2025-03-30,General Medicine,Urgent,35-49,Male,47,6.6,1,0,Discharged,Private
+H00822,2025-04-12,General Medicine,Elective,65+,Female,76,1.2,0,0,Discharged,Self-pay
+H00823,2025-04-25,Neurology,Urgent,18-34,Other/Not recorded,105,2.3,1,0,Discharged,Other
+H00824,2025-05-08,Emergency,Urgent,50-64,Male,159,3.4,1,0,Discharged,Public
+H00825,2025-05-21,Cardiology,Elective,0-17,Female,18,4.5,1,0,Discharged,Private
+H00826,2025-06-03,Orthopedics,Emergency,35-49,Other/Not recorded,47,0.7,0,0,Discharged,Self-pay
+H00827,2025-06-16,General Medicine,Urgent,65+,Male,76,6.7,1,0,Discharged,Other
+H00828,2025-06-29,General Medicine,Elective,18-34,Female,105,1.3,0,0,Discharged,Public
+H00829,2025-07-12,Neurology,Urgent,50-64,Other/Not recorded,134,2.4,1,0,Discharged,Private
+H00830,2025-07-25,Emergency,Emergency,0-17,Male,43,3.5,1,0,Discharged,Self-pay
+H00831,2025-08-07,Cardiology,Elective,35-49,Female,47,4.6,1,0,Discharged,Other
+H00832,2025-08-20,Orthopedics,Urgent,65+,Other/Not recorded,76,5.7,1,0,Discharged,Public
+H00833,2025-09-02,General Medicine,Emergency,18-34,Male,105,5.6,1,0,Discharged,Private
+H00834,2025-09-15,General Medicine,Elective,50-64,Female,134,1.4,0,0,Discharged,Self-pay
+H00835,2025-09-28,Neurology,Urgent,0-17,Other/Not recorded,18,2.5,1,0,Discharged,Other
+H00836,2025-10-11,Emergency,Urgent,35-49,Male,72,3.6,1,0,Discharged,Public
+H00837,2025-10-24,Cardiology,Elective,65+,Female,76,4.7,1,1,Readmitted,Private
+H00838,2025-11-06,Orthopedics,Urgent,18-34,Other/Not recorded,105,5.8,1,0,Discharged,Self-pay
+H00839,2025-11-19,General Medicine,Urgent,50-64,Male,134,6.9,1,0,Discharged,Other
+H00840,2025-12-02,Pediatrics,Emergency,0-17,Female,18,2,1,0,Discharged,Public
+H00841,2025-12-15,Neurology,Urgent,35-49,Other/Not recorded,47,2.6,1,0,Discharged,Private
+H00842,2025-12-28,Emergency,Urgent,65+,Male,101,3.7,1,0,Discharged,Self-pay
+H00843,2025-01-10,Cardiology,Elective,18-34,Female,105,4.8,1,0,Discharged,Other
+H00844,2025-01-23,Orthopedics,Urgent,50-64,Other/Not recorded,134,5.9,1,0,Discharged,Public
+H00845,2025-02-05,General Medicine,Urgent,0-17,Male,18,0.5,0,0,Discharged,Private
+H00846,2025-02-18,Pediatrics,Elective,35-49,Female,47,1.6,1,0,Discharged,Self-pay
+H00847,2025-03-03,Neurology,Emergency,65+,Other/Not recorded,76,6.9,1,0,Discharged,Other
+H00848,2025-03-16,Emergency,Urgent,18-34,Male,130,3.8,1,0,Discharged,Public
+H00849,2025-03-29,Cardiology,Elective,50-64,Female,134,4.9,1,0,Discharged,Private
+H00850,2025-04-11,Orthopedics,Urgent,0-17,Other/Not recorded,18,6,1,0,Discharged,Self-pay
+H00851,2025-04-24,General Medicine,Urgent,35-49,Male,47,0.6,0,0,Discharged,Other
+H00852,2025-05-07,Pediatrics,Elective,65+,Female,76,1.7,1,0,Discharged,Public
+H00853,2025-05-20,Emergency,Urgent,18-34,Other/Not recorded,130,2.8,1,1,Readmitted,Private
+H00854,2025-06-02,Emergency,Urgent,50-64,Male,159,3.9,1,0,Discharged,Self-pay
+H00855,2025-06-15,Cardiology,Elective,0-17,Female,18,5,1,0,Discharged,Other
+H00856,2025-06-28,Orthopedics,Urgent,35-49,Other/Not recorded,47,6.1,1,0,Discharged,Public
+H00857,2025-07-11,General Medicine,Urgent,65+,Male,76,0.7,0,0,Discharged,Private
+H00858,2025-07-24,Pediatrics,Elective,18-34,Female,105,1.8,1,1,Readmitted,Self-pay
+H00859,2025-08-06,Emergency,Urgent,50-64,Other/Not recorded,159,2.9,1,0,Discharged,Other
+H00860,2025-08-19,Emergency,Emergency,0-17,Male,43,7.5,1,0,Discharged,Public
+H00861,2025-09-01,Cardiology,Emergency,35-49,Female,47,8.2,1,0,Discharged,Private
+H00862,2025-09-14,Orthopedics,Urgent,65+,Other/Not recorded,76,6.2,1,0,Discharged,Self-pay
+H00863,2025-09-27,General Medicine,Urgent,18-34,Male,105,0.8,0,0,Discharged,Other
+H00864,2025-10-10,Pediatrics,Elective,50-64,Female,134,1.9,1,0,Discharged,Public
+H00865,2025-10-23,Emergency,Emergency,0-17,Other/Not recorded,43,2.5,1,0,Discharged,Private
+H00866,2025-11-05,Emergency,Urgent,35-49,Male,72,4.1,1,0,Discharged,Self-pay
+H00867,2025-11-18,Cardiology,Elective,65+,Female,76,5.2,1,0,Discharged,Other
+H00868,2025-12-01,Orthopedics,Emergency,18-34,Other/Not recorded,105,4.6,1,0,Discharged,Public
+H00869,2025-12-14,General Medicine,Urgent,50-64,Male,134,0.9,0,1,Readmitted,Private
+H00870,2025-12-27,Neurology,Elective,0-17,Female,18,2,1,0,Discharged,Self-pay
+H00871,2025-01-09,Emergency,Urgent,35-49,Other/Not recorded,72,3.1,1,0,Deceased,Other
+H00872,2025-01-22,Cardiology,Urgent,65+,Male,76,4.2,1,0,Discharged,Public
+H00873,2025-02-04,Orthopedics,Elective,18-34,Female,105,5.3,1,0,Discharged,Private
+H00874,2025-02-17,General Medicine,Urgent,50-64,Other/Not recorded,134,6.4,1,1,Readmitted,Self-pay
+H00875,2025-03-02,General Medicine,Emergency,0-17,Male,18,1,0,0,Discharged,Other
+H00876,2025-03-15,Neurology,Elective,35-49,Female,47,2.1,1,0,Discharged,Public
+H00877,2025-03-28,Emergency,Urgent,65+,Other/Not recorded,101,3.2,1,0,Discharged,Private
+H00878,2025-04-10,Cardiology,Urgent,18-34,Male,105,4.3,1,0,Discharged,Self-pay
+H00879,2025-04-23,Orthopedics,Elective,50-64,Female,134,5.4,1,1,Readmitted,Other
+H00880,2025-05-06,General Medicine,Urgent,0-17,Other/Not recorded,18,6.5,1,0,Discharged,Public
+H00881,2025-05-19,General Medicine,Urgent,35-49,Male,47,1.1,0,0,Discharged,Private
+H00882,2025-06-01,Neurology,Emergency,65+,Female,76,5.9,1,0,Discharged,Self-pay
+H00883,2025-06-14,Emergency,Urgent,18-34,Other/Not recorded,130,3.3,1,0,Discharged,Other
+H00884,2025-06-27,Cardiology,Urgent,50-64,Male,134,4.4,1,0,Discharged,Public
+H00885,2025-07-10,Orthopedics,Elective,0-17,Female,18,5.5,1,0,Discharged,Private
+H00886,2025-07-23,General Medicine,Urgent,35-49,Other/Not recorded,47,6.6,1,0,Discharged,Self-pay
+H00887,2025-08-05,Pediatrics,Urgent,65+,Male,76,1.2,0,0,Transferred,Other
+H00888,2025-08-18,Neurology,Elective,18-34,Female,105,2.3,1,0,Discharged,Public
+H00889,2025-08-31,Emergency,Urgent,50-64,Other/Not recorded,159,3.4,1,0,Discharged,Private
+H00890,2025-09-13,Cardiology,Urgent,0-17,Male,18,4.5,1,1,Readmitted,Self-pay
+H00891,2025-09-26,Orthopedics,Elective,35-49,Female,47,5.6,1,0,Discharged,Other
+H00892,2025-10-09,General Medicine,Urgent,65+,Other/Not recorded,76,6.7,1,0,Discharged,Public
+H00893,2025-10-22,Pediatrics,Urgent,18-34,Male,105,1.3,0,0,Discharged,Private
+H00894,2025-11-04,Neurology,Elective,50-64,Female,134,2.4,1,0,Discharged,Self-pay
+H00895,2025-11-17,Emergency,Emergency,0-17,Other/Not recorded,43,6.5,1,1,Readmitted,Other
+H00896,2025-11-30,Cardiology,Emergency,35-49,Male,47,7.2,1,0,Discharged,Public
+H00897,2025-12-13,Orthopedics,Elective,65+,Female,76,5.7,1,0,Discharged,Private
+H00898,2025-12-26,General Medicine,Urgent,18-34,Other/Not recorded,105,6.8,1,0,Discharged,Self-pay
+H00899,2025-01-08,Pediatrics,Urgent,50-64,Male,134,1.4,0,0,Discharged,Other
+H00900,2025-01-21,Emergency,Emergency,0-17,Female,43,1.5,1,1,Readmitted,Public
+H00901,2025-02-03,Emergency,Urgent,35-49,Other/Not recorded,72,3.6,1,0,Discharged,Private
+H00902,2025-02-16,Cardiology,Urgent,65+,Male,76,4.7,1,0,Discharged,Self-pay
+H00903,2025-03-01,Orthopedics,Emergency,18-34,Female,105,3.6,1,0,Discharged,Other
+H00904,2025-03-14,General Medicine,Urgent,50-64,Other/Not recorded,134,6.9,1,0,Discharged,Public
+H00905,2025-03-27,Pediatrics,Urgent,0-17,Male,18,1.5,1,0,Discharged,Private
+H00906,2025-04-09,Emergency,Urgent,35-49,Female,72,2.6,1,0,Discharged,Self-pay
+H00907,2025-04-22,Emergency,Urgent,65+,Other/Not recorded,101,3.7,1,0,Discharged,Other
+H00908,2025-05-05,Cardiology,Urgent,18-34,Male,105,4.8,1,0,Discharged,Public
+H00909,2025-05-18,Orthopedics,Elective,50-64,Female,134,5.9,1,0,Discharged,Private
+H00910,2025-05-31,General Medicine,Emergency,0-17,Other/Not recorded,18,8.5,1,0,Discharged,Self-pay
+H00911,2025-06-13,Pediatrics,Urgent,35-49,Male,47,1.6,1,0,Discharged,Other
+H00912,2025-06-26,Emergency,Urgent,65+,Female,101,2.7,1,0,Discharged,Public
+H00913,2025-07-09,Emergency,Urgent,18-34,Other/Not recorded,130,3.8,1,0,Discharged,Private
+H00914,2025-07-22,Cardiology,Urgent,50-64,Male,134,4.9,1,0,Discharged,Self-pay
+H00915,2025-08-04,Orthopedics,Elective,0-17,Female,18,6,1,0,Discharged,Other
+H00916,2025-08-17,General Medicine,Urgent,35-49,Other/Not recorded,47,0.6,0,1,Readmitted,Public
+H00917,2025-08-30,Pediatrics,Emergency,65+,Male,76,4.9,1,0,Discharged,Private
+H00918,2025-09-12,Emergency,Urgent,18-34,Female,130,2.8,1,0,Discharged,Self-pay
+H00919,2025-09-25,Emergency,Urgent,50-64,Other/Not recorded,159,3.9,1,0,Discharged,Other
+H00920,2025-10-08,Orthopedics,Urgent,0-17,Male,18,5,1,0,Discharged,Public
+H00921,2025-10-21,General Medicine,Elective,35-49,Female,47,6.1,1,0,Discharged,Private
+H00922,2025-11-03,General Medicine,Urgent,65+,Other/Not recorded,76,0.7,0,0,Discharged,Self-pay
+H00923,2025-11-16,Neurology,Urgent,18-34,Male,105,1.8,1,0,Discharged,Other
+H00924,2025-11-29,Emergency,Urgent,50-64,Female,159,2.9,1,0,Discharged,Public
+H00925,2025-12-12,Cardiology,Urgent,0-17,Other/Not recorded,18,4,1,0,Discharged,Private
+H00926,2025-12-25,Orthopedics,Urgent,35-49,Male,47,5.1,1,0,Discharged,Self-pay
+H00927,2025-01-07,General Medicine,Elective,65+,Female,76,6.2,1,0,Discharged,Other
+H00928,2025-01-20,General Medicine,Urgent,18-34,Other/Not recorded,105,0.8,0,0,Discharged,Public
+H00929,2025-02-02,Neurology,Urgent,50-64,Male,134,1.9,1,0,Discharged,Private
+H00930,2025-02-15,Emergency,Emergency,0-17,Female,43,5.5,1,0,Discharged,Self-pay
+H00931,2025-02-28,Cardiology,Emergency,35-49,Other/Not recorded,47,6.2,1,0,Discharged,Other
+H00932,2025-03-13,Orthopedics,Urgent,65+,Male,76,5.2,1,0,Discharged,Public
+H00933,2025-03-26,General Medicine,Elective,18-34,Female,105,6.3,1,0,Discharged,Private
+H00934,2025-04-08,General Medicine,Urgent,50-64,Other/Not recorded,134,0.9,0,0,Discharged,Self-pay
+H00935,2025-04-21,Neurology,Urgent,0-17,Male,18,2,1,0,Discharged,Other
+H00936,2025-05-04,Emergency,Urgent,35-49,Female,72,3.1,1,0,Discharged,Public
+H00937,2025-05-17,Cardiology,Urgent,65+,Other/Not recorded,76,4.2,1,1,Readmitted,Private
+H00938,2025-05-30,Orthopedics,Emergency,18-34,Male,105,2.6,1,0,Discharged,Self-pay
+H00939,2025-06-12,General Medicine,Elective,50-64,Female,134,6.4,1,0,Discharged,Other
+H00940,2025-06-25,Pediatrics,Urgent,0-17,Other/Not recorded,18,1,0,0,Discharged,Public
+H00941,2025-07-08,Neurology,Urgent,35-49,Male,47,2.1,1,0,Discharged,Private
+H00942,2025-07-21,Emergency,Urgent,65+,Female,101,3.2,1,0,Discharged,Self-pay
+H00943,2025-08-03,Cardiology,Urgent,18-34,Other/Not recorded,105,4.3,1,0,Discharged,Other
+H00944,2025-08-16,Orthopedics,Urgent,50-64,Male,134,5.4,1,0,Discharged,Public
+H00945,2025-08-29,General Medicine,Emergency,0-17,Female,18,7.5,1,0,Discharged,Private
+H00946,2025-09-11,Pediatrics,Urgent,35-49,Other/Not recorded,47,1.1,0,0,Discharged,Self-pay
+H00947,2025-09-24,Neurology,Urgent,65+,Male,76,2.2,1,0,Discharged,Other
+H00948,2025-10-07,Emergency,Urgent,18-34,Female,130,3.3,1,0,Discharged,Public
+H00949,2025-10-20,Cardiology,Urgent,50-64,Other/Not recorded,134,4.4,1,0,Discharged,Private
+H00950,2025-11-02,Orthopedics,Urgent,0-17,Male,18,5.5,1,0,Discharged,Self-pay
+H00951,2025-11-15,General Medicine,Elective,35-49,Female,47,6.6,1,0,Discharged,Other
+H00952,2025-11-28,Pediatrics,Emergency,65+,Other/Not recorded,76,3.9,1,0,Discharged,Public
+H00953,2025-12-11,Emergency,Urgent,18-34,Male,130,2.3,1,1,Readmitted,Private
+H00954,2025-12-24,Emergency,Urgent,50-64,Female,159,3.4,1,0,Discharged,Self-pay
+H00955,2025-01-06,Cardiology,Urgent,0-17,Other/Not recorded,18,4.5,1,0,Discharged,Other
+H00956,2025-01-19,Orthopedics,Urgent,35-49,Male,47,5.6,1,0,Discharged,Public
+H00957,2025-02-01,General Medicine,Elective,65+,Female,76,6.7,1,0,Discharged,Private
+H00958,2025-02-14,Pediatrics,Urgent,18-34,Other/Not recorded,105,1.3,0,1,Readmitted,Self-pay
+H00959,2025-02-27,Emergency,Urgent,50-64,Male,159,2.4,1,0,Discharged,Other
+H00960,2025-03-12,Emergency,Emergency,0-17,Female,43,1,0,0,Discharged,Public
+H00961,2025-03-25,Cardiology,Urgent,35-49,Other/Not recorded,47,4.6,1,0,Discharged,Private
+H00962,2025-04-07,Orthopedics,Urgent,65+,Male,76,5.7,1,0,Discharged,Self-pay
+H00963,2025-04-20,General Medicine,Elective,18-34,Female,105,6.8,1,0,Discharged,Other
+H00964,2025-05-03,Pediatrics,Urgent,50-64,Other/Not recorded,134,1.4,0,0,Discharged,Public
+H00965,2025-05-16,Emergency,Emergency,0-17,Male,43,4.5,1,0,Discharged,Private
+H00966,2025-05-29,Emergency,Urgent,35-49,Female,72,3.6,1,0,Discharged,Self-pay
+H00967,2025-06-11,Cardiology,Urgent,65+,Other/Not recorded,76,4.7,1,0,Discharged,Other
+H00968,2025-06-24,Orthopedics,Urgent,18-34,Male,105,5.8,1,0,Discharged,Public
+H00969,2025-07-07,General Medicine,Elective,50-64,Female,134,6.9,1,1,Readmitted,Private
+H00970,2025-07-20,Neurology,Urgent,0-17,Other/Not recorded,18,1.5,1,0,Discharged,Self-pay
+H00971,2025-08-02,Emergency,Urgent,35-49,Male,72,2.6,1,0,Deceased,Other
+H00972,2025-08-15,Cardiology,Elective,65+,Female,76,3.7,1,0,Discharged,Public
+H00973,2025-08-28,Orthopedics,Emergency,18-34,Other/Not recorded,105,1.6,1,0,Discharged,Private
+H00974,2025-09-10,General Medicine,Urgent,50-64,Male,134,5.9,1,1,Readmitted,Self-pay
+H00975,2025-09-23,General Medicine,Elective,0-17,Female,18,0.5,0,0,Discharged,Other
+H00976,2025-10-06,Neurology,Urgent,35-49,Other/Not recorded,47,1.6,1,0,Discharged,Public
+H00977,2025-10-19,Emergency,Urgent,65+,Male,101,2.7,1,0,Discharged,Private
+H00978,2025-11-01,Cardiology,Elective,18-34,Female,105,3.8,1,0,Discharged,Self-pay
+H00979,2025-11-14,Orthopedics,Urgent,50-64,Other/Not recorded,134,4.9,1,1,Readmitted,Other
+H00980,2025-11-27,General Medicine,Emergency,0-17,Male,18,6.5,1,0,Discharged,Public
+H00981,2025-12-10,General Medicine,Elective,35-49,Female,47,0.6,0,0,Discharged,Private
+H00982,2025-12-23,Neurology,Urgent,65+,Other/Not recorded,76,1.7,1,0,Discharged,Self-pay
+H00983,2025-01-05,Emergency,Urgent,18-34,Male,130,2.8,1,0,Discharged,Other
+H00984,2025-01-18,Cardiology,Elective,50-64,Female,134,3.9,1,0,Discharged,Public
+H00985,2025-01-31,Orthopedics,Urgent,0-17,Other/Not recorded,18,5,1,0,Discharged,Private
+H00986,2025-02-13,General Medicine,Urgent,35-49,Male,47,6.1,1,0,Discharged,Self-pay
+H00987,2025-02-26,Pediatrics,Emergency,65+,Female,76,2.9,1,0,Transferred,Other
+H00988,2025-03-11,Neurology,Urgent,18-34,Other/Not recorded,105,1.8,1,0,Discharged,Public
+H00989,2025-03-24,Emergency,Urgent,50-64,Male,159,2.9,1,0,Discharged,Private
+H00990,2025-04-06,Cardiology,Elective,0-17,Female,18,4,1,1,Readmitted,Self-pay
+H00991,2025-04-19,Orthopedics,Urgent,35-49,Other/Not recorded,47,5.1,1,0,Discharged,Other
+H00992,2025-05-02,General Medicine,Urgent,65+,Male,76,6.2,1,0,Discharged,Public
+H00993,2025-05-15,Pediatrics,Elective,18-34,Female,105,0.8,0,0,Discharged,Private
+H00994,2025-05-28,Neurology,Emergency,50-64,Other/Not recorded,134,7.8,1,0,Discharged,Self-pay
+H00995,2025-06-10,Emergency,Emergency,0-17,Male,43,8.5,1,1,Readmitted,Other
+H00996,2025-06-23,Cardiology,Elective,35-49,Female,47,4.1,1,0,Discharged,Public
+H00997,2025-07-06,Orthopedics,Urgent,65+,Other/Not recorded,76,5.2,1,0,Discharged,Private
+H00998,2025-07-19,General Medicine,Urgent,18-34,Male,105,6.3,1,0,Discharged,Self-pay
+H00999,2025-08-01,Pediatrics,Elective,50-64,Female,134,0.9,0,0,Discharged,Other
+H01000,2025-08-14,Emergency,Emergency,0-17,Other/Not recorded,43,3.5,1,1,Readmitted,Public
+H01001,2025-08-27,Emergency,Urgent,35-49,Male,72,3.1,1,0,Discharged,Private
+H01002,2025-09-09,Cardiology,Elective,65+,Female,76,4.2,1,0,Discharged,Self-pay
+H01003,2025-09-22,Orthopedics,Urgent,18-34,Other/Not recorded,105,5.3,1,0,Discharged,Other
+H01004,2025-10-05,General Medicine,Urgent,50-64,Male,134,6.4,1,0,Discharged,Public
+H01005,2025-10-18,Pediatrics,Elective,0-17,Female,18,1,0,0,Discharged,Private
+H01006,2025-10-31,Emergency,Urgent,35-49,Other/Not recorded,72,2.1,1,0,Discharged,Self-pay
+H01007,2025-11-13,Emergency,Urgent,65+,Male,101,3.2,1,0,Discharged,Other
+H01008,2025-11-26,Cardiology,Emergency,18-34,Female,105,0.6,0,0,Discharged,Public
+H01009,2025-12-09,Orthopedics,Urgent,50-64,Other/Not recorded,134,5.4,1,0,Discharged,Private
+H01010,2025-12-22,General Medicine,Urgent,0-17,Male,18,6.5,1,0,Discharged,Self-pay
+H01011,2025-01-04,Pediatrics,Elective,35-49,Female,47,1.1,0,0,Discharged,Other
+H01012,2025-01-17,Emergency,Urgent,65+,Other/Not recorded,101,2.2,1,0,Discharged,Public
+H01013,2025-01-30,Emergency,Urgent,18-34,Male,130,3.3,1,0,Discharged,Private
+H01014,2025-02-12,Cardiology,Elective,50-64,Female,134,4.4,1,0,Discharged,Self-pay
+H01015,2025-02-25,Orthopedics,Emergency,0-17,Other/Not recorded,18,5.5,1,0,Discharged,Other
+H01016,2025-03-10,General Medicine,Urgent,35-49,Male,47,6.6,1,1,Readmitted,Public
+H01017,2025-03-23,Pediatrics,Elective,65+,Female,76,1.2,0,0,Discharged,Private
+H01018,2025-04-05,Emergency,Urgent,18-34,Other/Not recorded,130,2.3,1,0,Discharged,Self-pay
+H01019,2025-04-18,Emergency,Urgent,50-64,Male,159,3.4,1,0,Discharged,Other
+H01020,2025-05-01,Orthopedics,Elective,0-17,Female,18,4.5,1,0,Discharged,Public
+H01021,2025-05-14,General Medicine,Urgent,35-49,Other/Not recorded,47,5.6,1,0,Discharged,Private
+H01022,2025-05-27,General Medicine,Emergency,65+,Male,76,1.9,1,0,Discharged,Self-pay
+H01023,2025-06-09,Neurology,Elective,18-34,Female,105,1.3,0,0,Discharged,Other
+H01024,2025-06-22,Emergency,Urgent,50-64,Other/Not recorded,159,2.4,1,0,Discharged,Public
+H01025,2025-07-05,Cardiology,Urgent,0-17,Male,18,3.5,1,0,Discharged,Private
+H01026,2025-07-18,Orthopedics,Elective,35-49,Female,47,4.6,1,0,Discharged,Self-pay
+H01027,2025-07-31,General Medicine,Urgent,65+,Other/Not recorded,76,5.7,1,0,Discharged,Other
+H01028,2025-08-13,General Medicine,Urgent,18-34,Male,105,6.8,1,0,Discharged,Public
+H01029,2025-08-26,Neurology,Emergency,50-64,Female,134,6.8,1,0,Discharged,Private
+H01030,2025-09-08,Emergency,Emergency,0-17,Other/Not recorded,43,7.5,1,0,Discharged,Self-pay
+H01031,2025-09-21,Cardiology,Urgent,35-49,Male,47,3.6,1,0,Discharged,Other
+H01032,2025-10-04,Orthopedics,Elective,65+,Female,76,4.7,1,0,Discharged,Public
+H01033,2025-10-17,General Medicine,Urgent,18-34,Other/Not recorded,105,5.8,1,0,Discharged,Private
+H01034,2025-10-30,General Medicine,Urgent,50-64,Male,134,6.9,1,0,Discharged,Self-pay
+H01035,2025-11-12,Neurology,Elective,0-17,Female,18,1.5,1,0,Discharged,Other
+H01036,2025-11-25,Emergency,Urgent,35-49,Other/Not recorded,72,2.6,1,0,Discharged,Public
+H01037,2025-12-08,Cardiology,Urgent,65+,Male,76,3.7,1,1,Readmitted,Private
+H01038,2025-12-21,Orthopedics,Elective,18-34,Female,105,4.8,1,0,Discharged,Self-pay
+H01039,2025-01-03,General Medicine,Urgent,50-64,Other/Not recorded,134,5.9,1,0,Discharged,Other
+H01040,2025-01-16,Pediatrics,Urgent,0-17,Male,18,0.5,0,0,Discharged,Public
+H01041,2025-01-29,Neurology,Elective,35-49,Female,47,1.6,1,0,Discharged,Private
+H01042,2025-02-11,Emergency,Urgent,65+,Other/Not recorded,101,2.7,1,0,Discharged,Self-pay
+H01043,2025-02-24,Cardiology,Emergency,18-34,Male,105,8.1,1,0,Discharged,Other
+H01044,2025-03-09,Orthopedics,Elective,50-64,Female,134,4.9,1,0,Discharged,Public
+H01045,2025-03-22,General Medicine,Urgent,0-17,Other/Not recorded,18,6,1,0,Discharged,Private
+H01046,2025-04-04,Pediatrics,Urgent,35-49,Male,47,0.6,0,0,Discharged,Self-pay
+H01047,2025-04-17,Neurology,Elective,65+,Female,76,1.7,1,0,Discharged,Other
+H01048,2025-04-30,Emergency,Urgent,18-34,Other/Not recorded,130,2.8,1,0,Discharged,Public
+H01049,2025-05-13,Cardiology,Urgent,50-64,Male,134,3.9,1,0,Discharged,Private
+H01050,2025-05-26,Orthopedics,Emergency,0-17,Female,18,4.5,1,0,Discharged,Self-pay
+H01051,2025-06-08,General Medicine,Urgent,35-49,Other/Not recorded,47,6.1,1,0,Discharged,Other
+H01052,2025-06-21,Pediatrics,Urgent,65+,Male,76,0.7,0,0,Discharged,Public
+H01053,2025-07-04,Emergency,Urgent,18-34,Female,130,1.8,1,1,Readmitted,Private
+H01054,2025-07-17,Emergency,Urgent,50-64,Other/Not recorded,159,2.9,1,0,Discharged,Self-pay
+H01055,2025-07-30,Cardiology,Urgent,0-17,Male,18,4,1,0,Discharged,Other
+H01056,2025-08-12,Orthopedics,Elective,35-49,Female,47,5.1,1,0,Discharged,Public
+H01057,2025-08-25,General Medicine,Emergency,65+,Other/Not recorded,76,0.9,0,0,Discharged,Private
+H01058,2025-09-07,Pediatrics,Urgent,18-34,Male,105,0.8,0,1,Readmitted,Self-pay
+H01059,2025-09-20,Emergency,Urgent,50-64,Female,159,1.9,1,0,Discharged,Other
+H01060,2025-10-03,Emergency,Emergency,0-17,Other/Not recorded,43,3,1,0,Discharged,Public
+H01061,2025-10-16,Cardiology,Urgent,35-49,Male,47,4.1,1,0,Discharged,Private
+H01062,2025-10-29,Orthopedics,Elective,65+,Female,76,5.2,1,0,Discharged,Self-pay
+H01063,2025-11-11,General Medicine,Urgent,18-34,Other/Not recorded,105,6.3,1,0,Discharged,Other
+H01064,2025-11-24,Pediatrics,Emergency,50-64,Male,134,5.8,1,0,Discharged,Public
+H01065,2025-12-07,Emergency,Emergency,0-17,Female,43,6.5,1,0,Discharged,Private
+H01066,2025-12-20,Emergency,Urgent,35-49,Other/Not recorded,72,3.1,1,0,Discharged,Self-pay
+H01067,2025-01-02,Cardiology,Urgent,65+,Male,76,4.2,1,0,Discharged,Other
+H01068,2025-01-15,Orthopedics,Elective,18-34,Female,105,5.3,1,0,Discharged,Public
+H01069,2025-01-28,General Medicine,Urgent,50-64,Other/Not recorded,134,6.4,1,1,Readmitted,Private
+H01070,2025-02-10,Neurology,Urgent,0-17,Male,18,1,0,0,Discharged,Self-pay
+H01071,2025-02-23,Emergency,Urgent,35-49,Female,72,2.1,1,0,Deceased,Other
+H01072,2025-03-08,Cardiology,Urgent,65+,Other/Not recorded,76,3.2,1,0,Discharged,Public
+H01073,2025-03-21,Orthopedics,Urgent,18-34,Male,105,4.3,1,0,Discharged,Private
+H01074,2025-04-03,General Medicine,Elective,50-64,Female,134,5.4,1,1,Readmitted,Self-pay
+H01075,2025-04-16,General Medicine,Urgent,0-17,Other/Not recorded,18,6.5,1,0,Discharged,Other
+H01076,2025-04-29,Neurology,Urgent,35-49,Male,47,1.1,0,0,Discharged,Public
+H01077,2025-05-12,Emergency,Urgent,65+,Female,101,2.2,1,0,Discharged,Private
+H01078,2025-05-25,Cardiology,Emergency,18-34,Other/Not recorded,105,7.1,1,0,Discharged,Self-pay
+H01079,2025-06-07,Orthopedics,Urgent,50-64,Male,134,4.4,1,1,Readmitted,Other
+H01080,2025-06-20,General Medicine,Elective,0-17,Female,18,5.5,1,0,Discharged,Public
+H01081,2025-07-03,General Medicine,Urgent,35-49,Other/Not recorded,47,6.6,1,0,Discharged,Private
+H01082,2025-07-16,Neurology,Urgent,65+,Male,76,1.2,0,0,Discharged,Self-pay
+H01083,2025-07-29,Emergency,Urgent,18-34,Female,130,2.3,1,0,Discharged,Other
+H01084,2025-08-11,Cardiology,Urgent,50-64,Other/Not recorded,134,3.4,1,0,Discharged,Public
+H01085,2025-08-24,Orthopedics,Emergency,0-17,Male,18,3.5,1,0,Discharged,Private
+H01086,2025-09-06,General Medicine,Elective,35-49,Female,47,5.6,1,0,Discharged,Self-pay
+H01087,2025-09-19,Pediatrics,Urgent,65+,Other/Not recorded,76,6.7,1,0,Transferred,Other
+H01088,2025-10-02,Neurology,Urgent,18-34,Male,105,1.3,0,0,Discharged,Public
+H01089,2025-10-15,Emergency,Urgent,50-64,Female,159,2.4,1,0,Discharged,Private
+H01090,2025-10-28,Cardiology,Urgent,0-17,Other/Not recorded,18,3.5,1,1,Readmitted,Self-pay
+H01091,2025-11-10,Orthopedics,Urgent,35-49,Male,47,4.6,1,0,Discharged,Other
+H01092,2025-11-23,General Medicine,Emergency,65+,Female,76,8.4,1,0,Discharged,Public
+H01093,2025-12-06,Pediatrics,Urgent,18-34,Other/Not recorded,105,6.8,1,0,Discharged,Private
+H01094,2025-12-19,Neurology,Urgent,50-64,Male,134,1.4,0,0,Discharged,Self-pay
+H01095,2025-01-01,Emergency,Emergency,0-17,Female,43,2,1,1,Readmitted,Other
+H01096,2025-01-14,Cardiology,Urgent,35-49,Other/Not recorded,47,3.6,1,0,Discharged,Public
+H01097,2025-01-27,Orthopedics,Urgent,65+,Male,76,4.7,1,0,Discharged,Private
+H01098,2025-02-09,General Medicine,Elective,18-34,Female,105,5.8,1,0,Discharged,Self-pay
+H01099,2025-02-22,Pediatrics,Emergency,50-64,Other/Not recorded,134,4.8,1,0,Discharged,Other
+H01100,2025-03-07,Emergency,Emergency,0-17,Male,43,5.5,1,1,Readmitted,Public
+H01101,2025-03-20,Emergency,Urgent,35-49,Female,72,2.6,1,0,Discharged,Private
+H01102,2025-04-02,Cardiology,Urgent,65+,Other/Not recorded,76,3.7,1,0,Discharged,Self-pay
+H01103,2025-04-15,Orthopedics,Urgent,18-34,Male,105,4.8,1,0,Discharged,Other
+H01104,2025-04-28,General Medicine,Elective,50-64,Female,134,5.9,1,0,Discharged,Public
+H01105,2025-05-11,Pediatrics,Urgent,0-17,Other/Not recorded,18,0.5,0,0,Discharged,Private
+H01106,2025-05-24,Emergency,Urgent,35-49,Male,72,1.6,1,0,Discharged,Self-pay
+H01107,2025-06-06,Emergency,Urgent,65+,Female,101,2.7,1,0,Discharged,Other
+H01108,2025-06-19,Cardiology,Urgent,18-34,Other/Not recorded,105,3.8,1,0,Discharged,Public
+H01109,2025-07-02,Orthopedics,Urgent,50-64,Male,134,4.9,1,0,Discharged,Private
+H01110,2025-07-15,General Medicine,Elective,0-17,Female,18,6,1,0,Discharged,Self-pay
+H01111,2025-07-28,Pediatrics,Urgent,35-49,Other/Not recorded,47,0.6,0,0,Discharged,Other
+H01112,2025-08-10,Emergency,Urgent,65+,Male,101,1.7,1,0,Discharged,Public
+H01113,2025-08-23,Emergency,Urgent,18-34,Female,130,2.8,1,0,Discharged,Private
+H01114,2025-09-05,Cardiology,Urgent,50-64,Other/Not recorded,134,3.9,1,0,Discharged,Self-pay
+H01115,2025-09-18,Orthopedics,Urgent,0-17,Male,18,5,1,0,Discharged,Other
+H01116,2025-10-01,General Medicine,Elective,35-49,Female,47,6.1,1,1,Readmitted,Public
+H01117,2025-10-14,Pediatrics,Urgent,65+,Other/Not recorded,76,0.7,0,0,Discharged,Private
+H01118,2025-10-27,Emergency,Urgent,18-34,Male,130,1.8,1,0,Discharged,Self-pay
+H01119,2025-11-09,Emergency,Urgent,50-64,Female,159,2.9,1,0,Discharged,Other
+H01120,2025-11-22,Orthopedics,Emergency,0-17,Other/Not recorded,18,2.5,1,0,Discharged,Public
+H01121,2025-12-05,General Medicine,Urgent,35-49,Male,47,5.1,1,0,Discharged,Private
+H01122,2025-12-18,General Medicine,Elective,65+,Female,76,6.2,1,0,Discharged,Self-pay
+H01123,2025-12-31,Neurology,Urgent,18-34,Other/Not recorded,105,0.8,0,0,Discharged,Other
+H01124,2025-01-13,Emergency,Urgent,50-64,Male,159,1.9,1,0,Discharged,Public
+H01125,2025-01-26,Cardiology,Elective,0-17,Female,18,3,1,0,Discharged,Private
+H01126,2025-02-08,Orthopedics,Urgent,35-49,Other/Not recorded,47,4.1,1,0,Discharged,Self-pay
+H01127,2025-02-21,General Medicine,Emergency,65+,Male,76,7.4,1,0,Discharged,Other
+H01128,2025-03-06,General Medicine,Elective,18-34,Female,105,6.3,1,0,Discharged,Public
+H01129,2025-03-19,Neurology,Urgent,50-64,Other/Not recorded,134,0.9,0,0,Discharged,Private
+H01130,2025-04-01,Emergency,Emergency,0-17,Male,43,1,0,0,Discharged,Self-pay
+H01131,2025-04-14,Cardiology,Elective,35-49,Female,47,3.1,1,0,Discharged,Other
+H01132,2025-04-27,Orthopedics,Urgent,65+,Other/Not recorded,76,4.2,1,0,Discharged,Public
+H01133,2025-05-10,General Medicine,Urgent,18-34,Male,105,5.3,1,0,Discharged,Private
+H01134,2025-05-23,General Medicine,Emergency,50-64,Female,134,3.8,1,0,Discharged,Self-pay
+H01135,2025-06-05,Neurology,Urgent,0-17,Other/Not recorded,18,1,0,0,Discharged,Other
+H01136,2025-06-18,Emergency,Urgent,35-49,Male,72,2.1,1,0,Discharged,Public
+H01137,2025-07-01,Cardiology,Elective,65+,Female,76,3.2,1,1,Readmitted,Private
+H01138,2025-07-14,Orthopedics,Urgent,18-34,Other/Not recorded,105,4.3,1,0,Discharged,Self-pay
+H01139,2025-07-27,General Medicine,Urgent,50-64,Male,134,5.4,1,0,Discharged,Other
+H01140,2025-08-09,Pediatrics,Elective,0-17,Female,18,6.5,1,0,Discharged,Public
+H01141,2025-08-22,Neurology,Emergency,35-49,Other/Not recorded,47,8.7,1,0,Discharged,Private
+H01142,2025-09-04,Emergency,Urgent,65+,Male,101,2.2,1,0,Discharged,Self-pay
+H01143,2025-09-17,Cardiology,Elective,18-34,Female,105,3.3,1,0,Discharged,Other
+H01144,2025-09-30,Orthopedics,Urgent,50-64,Other/Not recorded,134,4.4,1,0,Discharged,Public
+H01145,2025-10-13,General Medicine,Urgent,0-17,Male,18,5.5,1,0,Discharged,Private
+H01146,2025-10-26,Pediatrics,Elective,35-49,Female,47,6.6,1,0,Discharged,Self-pay
+H01147,2025-11-08,Neurology,Urgent,65+,Other/Not recorded,76,1.2,0,0,Discharged,Other
+H01148,2025-11-21,Emergency,Urgent,18-34,Male,130,2.3,1,0,Discharged,Public
+H01149,2025-12-04,Cardiology,Elective,50-64,Female,134,3.4,1,0,Discharged,Private
+H01150,2025-12-17,Orthopedics,Urgent,0-17,Other/Not recorded,18,4.5,1,0,Discharged,Self-pay
+H01151,2025-12-30,General Medicine,Urgent,35-49,Male,47,5.6,1,0,Discharged,Other
+H01152,2025-01-12,Pediatrics,Elective,65+,Female,76,6.7,1,0,Discharged,Public
+H01153,2025-01-25,Emergency,Urgent,18-34,Other/Not recorded,130,1.3,0,1,Readmitted,Private
+H01154,2025-02-07,Emergency,Urgent,50-64,Male,159,2.4,1,0,Discharged,Self-pay
+H01155,2025-02-20,Cardiology,Emergency,0-17,Female,18,1.5,1,0,Discharged,Other
+H01156,2025-03-05,Orthopedics,Urgent,35-49,Other/Not recorded,47,4.6,1,0,Discharged,Public
+H01157,2025-03-18,General Medicine,Urgent,65+,Male,76,5.7,1,0,Discharged,Private
+H01158,2025-03-31,Pediatrics,Elective,18-34,Female,105,6.8,1,1,Readmitted,Self-pay
+H01159,2025-04-13,Emergency,Urgent,50-64,Other/Not recorded,159,1.4,0,0,Discharged,Other
+H01160,2025-04-26,Emergency,Emergency,0-17,Male,43,5,1,0,Discharged,Public
+H01161,2025-05-09,Cardiology,Elective,35-49,Female,47,3.6,1,0,Discharged,Private
+H01162,2025-05-22,Orthopedics,Emergency,65+,Other/Not recorded,76,6.4,1,0,Discharged,Self-pay
+H01163,2025-06-04,General Medicine,Urgent,18-34,Male,105,5.8,1,0,Discharged,Other
+H01164,2025-06-17,Pediatrics,Elective,50-64,Female,134,6.9,1,0,Discharged,Public
+H01165,2025-06-30,Emergency,Emergency,0-17,Other/Not recorded,43,8.5,1,0,Discharged,Private
+H01166,2025-07-13,Emergency,Urgent,35-49,Male,72,2.6,1,0,Discharged,Self-pay
+H01167,2025-07-26,Cardiology,Elective,65+,Female,76,3.7,1,0,Discharged,Other
+H01168,2025-08-08,Orthopedics,Urgent,18-34,Other/Not recorded,105,4.8,1,0,Discharged,Public
+H01169,2025-08-21,General Medicine,Emergency,50-64,Male,134,2.8,1,1,Readmitted,Private
+H01170,2025-09-03,Neurology,Elective,0-17,Female,18,0.5,0,0,Discharged,Self-pay
+H01171,2025-09-16,Emergency,Urgent,35-49,Other/Not recorded,72,1.6,1,0,Deceased,Other
+H01172,2025-09-29,Cardiology,Urgent,65+,Male,76,2.7,1,0,Discharged,Public
+H01173,2025-10-12,Orthopedics,Elective,18-34,Female,105,3.8,1,0,Discharged,Private
+H01174,2025-10-25,General Medicine,Urgent,50-64,Other/Not recorded,134,4.9,1,1,Readmitted,Self-pay
+H01175,2025-11-07,General Medicine,Urgent,0-17,Male,18,6,1,0,Discharged,Other
+H01176,2025-11-20,Neurology,Emergency,35-49,Female,47,7.7,1,0,Discharged,Public
+H01177,2025-12-03,Emergency,Urgent,65+,Other/Not recorded,101,1.7,1,0,Discharged,Private
+H01178,2025-12-16,Cardiology,Urgent,18-34,Male,105,2.8,1,0,Discharged,Self-pay
+H01179,2025-12-29,Orthopedics,Elective,50-64,Female,134,3.9,1,1,Readmitted,Other
+H01180,2025-01-11,General Medicine,Urgent,0-17,Other/Not recorded,18,5,1,0,Discharged,Public
+H01181,2025-01-24,General Medicine,Urgent,35-49,Male,47,6.1,1,0,Discharged,Private
+H01182,2025-02-06,Neurology,Elective,65+,Female,76,0.7,0,0,Discharged,Self-pay
+H01183,2025-02-19,Emergency,Urgent,18-34,Other/Not recorded,130,1.8,1,0,Discharged,Other
+H01184,2025-03-04,Cardiology,Urgent,50-64,Male,134,2.9,1,0,Discharged,Public
+H01185,2025-03-17,Orthopedics,Elective,0-17,Female,18,4,1,0,Discharged,Private
+H01186,2025-03-30,General Medicine,Urgent,35-49,Other/Not recorded,47,5.1,1,0,Discharged,Self-pay
+H01187,2025-04-12,Pediatrics,Urgent,65+,Male,76,6.2,1,0,Transferred,Other
+H01188,2025-04-25,Neurology,Elective,18-34,Female,105,0.8,0,0,Discharged,Public
+H01189,2025-05-08,Emergency,Urgent,50-64,Other/Not recorded,159,1.9,1,0,Discharged,Private
+H01190,2025-05-21,Cardiology,Emergency,0-17,Male,18,0.5,0,1,Readmitted,Self-pay
+H01191,2025-06-03,Orthopedics,Elective,35-49,Female,47,4.1,1,0,Discharged,Other
+H01192,2025-06-16,General Medicine,Urgent,65+,Other/Not recorded,76,5.2,1,0,Discharged,Public
+H01193,2025-06-29,Pediatrics,Urgent,18-34,Male,105,6.3,1,0,Discharged,Private
+H01194,2025-07-12,Neurology,Elective,50-64,Female,134,0.9,0,0,Discharged,Self-pay
+H01195,2025-07-25,Emergency,Emergency,0-17,Other/Not recorded,43,4,1,1,Readmitted,Other
+H01196,2025-08-07,Cardiology,Urgent,35-49,Male,47,3.1,1,0,Discharged,Public
+H01197,2025-08-20,Orthopedics,Emergency,65+,Female,76,5.4,1,0,Discharged,Private
+H01198,2025-09-02,General Medicine,Urgent,18-34,Other/Not recorded,105,5.3,1,0,Discharged,Self-pay
+H01199,2025-09-15,Pediatrics,Urgent,50-64,Male,134,6.4,1,0,Discharged,Other
+H01200,2025-09-28,Emergency,Emergency,0-17,Female,43,7.5,1,1,Readmitted,Public
