@@ -18,7 +18,7 @@ Explore department volumes, waiting times, length of stay, simulated readmission
 
 ### Department performance
 
-![Department performance visualization](visuals/department-performance.svg)
+![Department performance visualization](visuals/department-performance-chart.svg)
 
 These visuals are illustrative project graphics. Use the live dashboard for filtered views calculated from the synthetic encounter dataset.
 
